@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-04T13:06:21.846925+00:00",
+  "generated_at": "2026-12-04T20:03:18.197331+00:00",
   "counts": {
-    "total": 311,
-    "new": 9
+    "total": 315,
+    "new": 7
   },
   "health": {
-    "ok": 50,
+    "ok": 52,
     "total": 56,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.montgomerycountymd.gov', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 30,
+        "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 167,
+        "count": 169,
         "error": ""
       },
       {
@@ -46,9 +46,9 @@
       },
       {
         "source": "Baton Rouge LA — Bid Openings",
-        "ok": true,
-        "count": 500,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Texas — Spot Bid Fair FY2026",
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 331,
+        "count": 313,
         "error": ""
       },
       {
@@ -70,9 +70,9 @@
       },
       {
         "source": "New York City — Current RFP (MOCS)",
-        "ok": false,
-        "count": 0,
-        "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/bzjf-rmtp.json?%24limit=500&%24order=due_date+DESC"
+        "ok": true,
+        "count": 111,
+        "error": ""
       },
       {
         "source": "New York State — SUCF Advertised Procurements",
@@ -88,9 +88,9 @@
       },
       {
         "source": "Montgomery County MD — Open Solicitations (Contracts)",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.montgomerycountymd.gov', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 500,
+        "error": ""
       },
       {
         "source": "Cincinnati OH — Business Opportunities (Bids & RFPs)",
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 80,
+        "count": 82,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 489,
+        "count": 484,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 39,
+        "count": 43,
         "error": ""
       },
       {
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 446,
+        "count": 469,
         "error": ""
       },
       {
@@ -149,19 +149,19 @@
       {
         "source": "Ionwave",
         "ok": true,
-        "count": 67,
-        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1"
+        "count": 46,
+        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; Tarrant County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1"
       },
       {
         "source": "BuySpeed",
         "ok": true,
-        "count": 1289,
+        "count": 1284,
         "error": ""
       },
       {
         "source": "Ivalua",
         "ok": true,
-        "count": 67,
+        "count": 70,
         "error": ""
       },
       {
@@ -179,7 +179,7 @@
       {
         "source": "JAGGAER",
         "ok": true,
-        "count": 60,
+        "count": 62,
         "error": ""
       },
       {
@@ -215,7 +215,7 @@
       {
         "source": "CivicPlus Bids",
         "ok": true,
-        "count": 273,
+        "count": 280,
         "error": "City of Buffalo, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.buffalony.gov/bids.aspx; City of Yonkers, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.yonkersny.gov/Bids.aspx?CatID=showStatus&txtSort=Title&showAllBids=&Status=open; Scott County, MN: HTTPError: 403 Client Error: Forbidden for url: https://www.scottcountymn.gov/bids.aspx"
       },
       {
@@ -234,7 +234,7 @@
         "source": "Tennessee Central Procurement Office",
         "ok": false,
         "count": 0,
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/invitations-to-bid--itb-.html"
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Atlanta Regional Commission, GA",
@@ -251,79 +251,79 @@
       {
         "source": "NY Power Authority",
         "ok": true,
-        "count": 25,
+        "count": 24,
         "error": ""
       },
       {
         "source": "DemandStar",
         "ok": true,
-        "count": 44,
+        "count": 47,
         "error": ""
       },
       {
         "source": "NYS Contract Reporter",
         "ok": true,
-        "count": 875,
+        "count": 876,
         "error": ""
       },
       {
         "source": "Washington WEBS",
         "ok": true,
-        "count": 108,
+        "count": 110,
         "error": ""
       },
       {
         "source": "Bid Locker",
         "ok": true,
-        "count": 53,
+        "count": 52,
         "error": ""
       },
       {
         "source": "PeopleSoft Bids",
         "ok": true,
-        "count": 25,
+        "count": 21,
         "error": ""
       },
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 127,
+        "count": 128,
         "error": ""
       },
       {
         "source": "North Carolina eVP",
         "ok": true,
-        "count": 259,
+        "count": 265,
         "error": ""
       },
       {
         "source": "Georgia Procurement Registry",
         "ok": true,
-        "count": 493,
+        "count": 487,
         "error": ""
       },
       {
         "source": "Pennsylvania eMarketplace",
         "ok": true,
-        "count": 192,
+        "count": 190,
         "error": ""
       },
       {
         "source": "Florida Vendor Bid System",
         "ok": true,
-        "count": 102,
+        "count": 103,
         "error": ""
       },
       {
         "source": "California Cal eProcure",
         "ok": true,
-        "count": 343,
+        "count": 352,
         "error": ""
       },
       {
         "source": "State of Iowa — Bid Opportunities",
         "ok": true,
-        "count": 53,
+        "count": 52,
         "error": ""
       },
       {
@@ -341,7 +341,7 @@
       {
         "source": "Camden County, NJ",
         "ok": true,
-        "count": 17,
+        "count": 18,
         "error": ""
       }
     ]
@@ -349,8 +349,8 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 23,
-      "agency_count": 21,
+      "opportunity_count": 24,
+      "agency_count": 22,
       "state_count": 6,
       "states": [
         "CA",
@@ -360,7 +360,7 @@
         "NY",
         "PA"
       ],
-      "demand_score": 69,
+      "demand_score": 72,
       "examples": [
         {
           "title": "280-10-26-0002 — RFP for City of Lexington Permitting and Development Review Software",
@@ -370,6 +370,15 @@
           "due_date": "2026-12-15",
           "it_score": 78,
           "source_name": "North Carolina eVP"
+        },
+        {
+          "title": "TWIC Card and Driver’s License Reader Solutions",
+          "agency": "City of St. Petersburg",
+          "state": "FL",
+          "url": "https://procurement.opengov.com/portal/stpete/projects/329768",
+          "due_date": "2027-01-19",
+          "it_score": 57,
+          "source_name": "OpenGov — City of St. Petersburg, FL"
         },
         {
           "title": "OCA POL | TM3 – Omnissa Software License Renewal",
@@ -442,15 +451,6 @@
           "due_date": "2026-12-22",
           "it_score": 42,
           "source_name": "NYS Contract Reporter"
-        },
-        {
-          "title": "HOSTING, LICENSING, UPGRADES, MAINTENANCE AND TECHNICAL SUPPORT OF THE ARCS",
-          "agency": "Fire Department",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "",
-          "it_score": 36,
-          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -545,7 +545,7 @@
     },
     {
       "name": "ERP / Finance / HR",
-      "opportunity_count": 7,
+      "opportunity_count": 8,
       "agency_count": 7,
       "state_count": 5,
       "states": [
@@ -574,6 +574,15 @@
           "due_date": "2026-12-04",
           "it_score": 57,
           "source_name": "NYS Contract Reporter"
+        },
+        {
+          "title": "TIMEKEEPING SOFTWARE & HARDWARE",
+          "agency": "Westchester County, NY",
+          "state": "NY",
+          "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/TIMEKEEPING-SOFTWARE-HARDWARE/0000445475?purchasingGroupId=8411151&origin=2",
+          "due_date": "2026-12-09",
+          "it_score": 51,
+          "source_name": "BidNet Direct — Westchester County, NY"
         },
         {
           "title": "TIMEKEEPING SOFTWARE RENEWAL",
@@ -691,6 +700,65 @@
       ]
     },
     {
+      "name": "Data / Analytics / Dashboards",
+      "opportunity_count": 5,
+      "agency_count": 5,
+      "state_count": 3,
+      "states": [
+        "DC",
+        "MA",
+        "NY"
+      ],
+      "demand_score": 18,
+      "examples": [
+        {
+          "title": "Perinatal and Infant Community Health Collaboratives Data Management and Information System",
+          "agency": "Health, NYS Dept. of — Division of Family Health",
+          "state": "NY",
+          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141187",
+          "due_date": "2027-01-26",
+          "it_score": 42,
+          "source_name": "NYS Contract Reporter"
+        },
+        {
+          "title": "RFP for Sustainability Data Analytics Services",
+          "agency": "Research Foundation of the State University of New York",
+          "state": "NY",
+          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2139973",
+          "due_date": "2026-12-11",
+          "it_score": 42,
+          "source_name": "NYS Contract Reporter"
+        },
+        {
+          "title": "RFP - Provider Data Management System and Services",
+          "agency": "Department of Health Care Finance",
+          "state": "DC",
+          "url": "https://ocp.dc.gov/service/solicitations",
+          "due_date": "2027-01-08",
+          "it_score": 42,
+          "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "Bid Extension: RFP for Provider Data Management services",
+          "agency": "NYC Health + Hospitals",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "",
+          "it_score": 36,
+          "source_name": "New York City — City Record (Procurement)"
+        },
+        {
+          "title": "ITS86 - Labor Market Information and Analytics Services RFQ",
+          "agency": "MassAbility",
+          "state": "MA",
+          "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1071-AO-02021-135827&external=true&parentUrl=close",
+          "due_date": "2026-12-15",
+          "it_score": 36,
+          "source_name": "BuySpeed — COMMBUYS (Massachusetts)"
+        }
+      ]
+    },
+    {
       "name": "311 / Case & Constituent Management",
       "opportunity_count": 5,
       "agency_count": 5,
@@ -749,106 +817,6 @@
       ]
     },
     {
-      "name": "Records & Document Management (ECM)",
-      "opportunity_count": 4,
-      "agency_count": 4,
-      "state_count": 3,
-      "states": [
-        "CA",
-        "NY",
-        "VA"
-      ],
-      "demand_score": 15,
-      "examples": [
-        {
-          "title": "Technical Consultant - Oracle Financials & Document Management Support",
-          "agency": "Criminal Justice Services, NYS Division of — Purchasing",
-          "state": "NY",
-          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2140946",
-          "due_date": "2026-12-21",
-          "it_score": 57,
-          "source_name": "NYS Contract Reporter"
-        },
-        {
-          "title": "Support for the Electronic Document Management System (EDMS)",
-          "agency": "Prince William County",
-          "state": "VA",
-          "url": "https://epvd.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000007773115",
-          "due_date": "2026-12-04",
-          "it_score": 57,
-          "source_name": "Oracle Fusion — Prince William County"
-        },
-        {
-          "title": "GCS-10637-S - REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES - Closing: Continuous",
-          "agency": "Los Angeles County",
-          "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000c2b0oIAA",
-          "due_date": "2028-04-01",
-          "it_score": 36,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
-        },
-        {
-          "title": "GCS-10637-S — REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES",
-          "agency": "Los Angeles County — Internal Services",
-          "state": "CA",
-          "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=GCS-10637-S",
-          "due_date": "",
-          "it_score": 36,
-          "source_name": "Los Angeles County, CA"
-        }
-      ]
-    },
-    {
-      "name": "Data / Analytics / Dashboards",
-      "opportunity_count": 4,
-      "agency_count": 4,
-      "state_count": 3,
-      "states": [
-        "DC",
-        "MA",
-        "NY"
-      ],
-      "demand_score": 15,
-      "examples": [
-        {
-          "title": "Perinatal and Infant Community Health Collaboratives Data Management and Information System",
-          "agency": "Health, NYS Dept. of — Division of Family Health",
-          "state": "NY",
-          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141187",
-          "due_date": "2027-01-26",
-          "it_score": 42,
-          "source_name": "NYS Contract Reporter"
-        },
-        {
-          "title": "RFP - Provider Data Management System and Services",
-          "agency": "Department of Health Care Finance",
-          "state": "DC",
-          "url": "https://ocp.dc.gov/service/solicitations",
-          "due_date": "2027-01-08",
-          "it_score": 42,
-          "source_name": "Washington DC — Solicitations (PASS)"
-        },
-        {
-          "title": "Bid Extension: RFP for Provider Data Management services",
-          "agency": "NYC Health + Hospitals",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "",
-          "it_score": 36,
-          "source_name": "New York City — City Record (Procurement)"
-        },
-        {
-          "title": "ITS86 - Labor Market Information and Analytics Services RFQ",
-          "agency": "MassAbility",
-          "state": "MA",
-          "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1071-AO-02021-135827&external=true&parentUrl=close",
-          "due_date": "2026-12-15",
-          "it_score": 36,
-          "source_name": "BuySpeed — COMMBUYS (Massachusetts)"
-        }
-      ]
-    },
-    {
       "name": "Website / Portal / Digital Services",
       "opportunity_count": 4,
       "agency_count": 4,
@@ -894,6 +862,46 @@
           "due_date": "2027-01-08",
           "it_score": 36,
           "source_name": "BuySpeed — COMMBUYS (Massachusetts)"
+        }
+      ]
+    },
+    {
+      "name": "Records & Document Management (ECM)",
+      "opportunity_count": 3,
+      "agency_count": 3,
+      "state_count": 2,
+      "states": [
+        "CA",
+        "NY"
+      ],
+      "demand_score": 11,
+      "examples": [
+        {
+          "title": "Technical Consultant - Oracle Financials & Document Management Support",
+          "agency": "Criminal Justice Services, NYS Division of — Purchasing",
+          "state": "NY",
+          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2140946",
+          "due_date": "2026-12-21",
+          "it_score": 57,
+          "source_name": "NYS Contract Reporter"
+        },
+        {
+          "title": "GCS-10637-S - REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES - Closing: Continuous",
+          "agency": "Los Angeles County",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000c2b0oIAA",
+          "due_date": "2028-04-01",
+          "it_score": 36,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "GCS-10637-S — REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES",
+          "agency": "Los Angeles County — Internal Services",
+          "state": "CA",
+          "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=GCS-10637-S",
+          "due_date": "",
+          "it_score": 36,
+          "source_name": "Los Angeles County, CA"
         }
       ]
     },
@@ -1085,7 +1093,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2027-01-15",
       "it_score": 100,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software",
@@ -1179,7 +1187,7 @@
       "posted_date": "2026-12-03",
       "due_date": "2027-01-08",
       "it_score": 98,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software",
@@ -1223,7 +1231,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2027-01-15",
       "it_score": 78,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software",
@@ -1445,6 +1453,28 @@
       ]
     },
     {
+      "id": "nyscr:2141429",
+      "source_name": "NYS Contract Reporter",
+      "title": "PROTECT Chemical Detection System Software",
+      "description": "PROTECT Chemical Detection System Software — Category: Information Technology — Ad type: General",
+      "agency": "MTA - NYC Transit (NYCT)",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141429",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-12-04",
+      "due_date": "2027-01-05",
+      "it_score": 63,
+      "is_new": false,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software",
+        "system",
+        "information technology"
+      ]
+    },
+    {
       "id": "ivalua:sdbuynet.sandiegocounty.gov:BPM013331",
       "source_name": "Ivalua — San Diego County, CA",
       "title": "RFQ - PHONE AND WEB-BASED ETHICS HOTLINE WITH REPORTING SERVICES AND CASE MANAGEMENT SYSTEM",
@@ -1643,27 +1673,6 @@
       ]
     },
     {
-      "id": "nyscr:2141429",
-      "source_name": "NYS Contract Reporter",
-      "title": "PROTECT Chemical Detection System Software i",
-      "description": "PROTECT Chemical Detection System Software i — Category: Construction Vertical: Building Construction; Rehabilitation & New Construction — Ad type: General",
-      "agency": "MTA - NYC Transit (NYCT)",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141429",
-      "naics": "",
-      "psc": "",
-      "set_aside": "General",
-      "posted_date": "2026-12-04",
-      "due_date": "2027-01-05",
-      "it_score": 57,
-      "is_new": true,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "software",
-        "system"
-      ]
-    },
-    {
       "id": "paemkt:Doc2322165885",
       "source_name": "Pennsylvania eMarketplace",
       "title": "Doc2322165885 — Clinical Placement and Education Management System",
@@ -1682,6 +1691,27 @@
       "matched_keywords": [
         "system",
         "cloud"
+      ]
+    },
+    {
+      "id": "opengov:stpete:329768",
+      "source_name": "OpenGov — City of St. Petersburg, FL",
+      "title": "TWIC Card and Driver’s License Reader Solutions",
+      "description": "The City of St. Petersburg (“City”) is issuing this Request for Information (“RFI”) to gather market information and budgetary cost estimates for the purchase, installation, and integration of Transportation Worker Identification Credential (TWIC) card readers and driver’s license readers at the St. Petersburg Municipal Marina.",
+      "agency": "City of St. Petersburg",
+      "state": "FL",
+      "url": "https://procurement.opengov.com/portal/stpete/projects/329768",
+      "naics": "",
+      "psc": "",
+      "set_aside": "RFI- 27 - 036",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-19",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "integration",
+        "license"
       ]
     },
     {
@@ -2021,27 +2051,6 @@
       ]
     },
     {
-      "id": "oraclefusion:epvd.fa.us2.oraclecloud.com:700633-27",
-      "source_name": "Oracle Fusion — Prince William County",
-      "title": "Support for the Electronic Document Management System (EDMS)",
-      "description": "[Request for Proposal] Support for the Electronic Document Management System (EDMS)",
-      "agency": "Prince William County",
-      "state": "VA",
-      "url": "https://epvd.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000007773115",
-      "naics": "",
-      "psc": "",
-      "set_aside": "700633-27",
-      "posted_date": "2026-11-06",
-      "due_date": "2026-12-04",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "system",
-        "document management"
-      ]
-    },
-    {
       "id": "nyscr:2140435",
       "source_name": "NYS Contract Reporter",
       "title": "RFB-2906 NETWORK HARDWARE AND SOFTWARE BY MANUFACTURER SUPPLEMENTAL",
@@ -2357,6 +2366,27 @@
       ]
     },
     {
+      "id": "caleprocure:5225:0000041095",
+      "source_name": "California Cal eProcure",
+      "title": "0000041095 — CDCR PR 10862637 -BLUE PRISM DIGITAL WORKFORCE [SAAS]",
+      "description": "CDCR PR 10862637 -BLUE PRISM DIGITAL WORKFORCE [SAAS] | Type: RFx | Contact: Robin Ramirez robin.ramirez@cdcr.ca.gov",
+      "agency": "State of California (BU 5225, cdcr.ca.gov)",
+      "state": "CA",
+      "url": "https://caleprocure.ca.gov/event/5225/0000041095",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-23",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "saas",
+        "digital"
+      ]
+    },
+    {
       "id": "caleprocure:7730:0000040877",
       "source_name": "California Cal eProcure",
       "title": "0000040877 — IFB FTB-2627-00911 Genesys Software Subscriptions and Application Support Services",
@@ -2415,6 +2445,46 @@
       "first_seen": "2026-10-16",
       "matched_keywords": [
         "development"
+      ]
+    },
+    {
+      "id": "bidnetdirect:new-york/westchester-county-purchasing:RFQ-WC260813",
+      "source_name": "BidNet Direct — Westchester County, NY",
+      "title": "TIMEKEEPING SOFTWARE & HARDWARE",
+      "description": "TIMEKEEPING SOFTWARE & HARDWARE",
+      "agency": "Westchester County, NY",
+      "state": "NY",
+      "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/TIMEKEEPING-SOFTWARE-HARDWARE/0000445475?purchasingGroupId=8411151&origin=2",
+      "naics": "",
+      "psc": "",
+      "set_aside": "RFQ-WC260813",
+      "posted_date": "2026-12-04",
+      "due_date": "2026-12-09",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "ivalua:passport.cityofnewyork.us:39574",
+      "source_name": "Ivalua — NYC PASSPort (City of New York), NY",
+      "title": "78127Y0073- Risk Assessment Licenses Sole Source",
+      "description": "78127Y0073- Risk Assessment Licenses Sole Source — IT Operations Management Software",
+      "agency": "NYC PASSPort (City of New York), NY",
+      "state": "NY",
+      "url": "https://passport.cityofnewyork.us/page.aspx/en/bpm/process_manage_extranet/39574",
+      "naics": "",
+      "psc": "IT Operations Management Software",
+      "set_aside": "",
+      "posted_date": "2026-12-04",
+      "due_date": "2026-12-15",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -2678,26 +2748,6 @@
       ]
     },
     {
-      "id": "ionwave:tarrantcountytx:F2027057 Addendum 1",
-      "source_name": "Ionwave — Tarrant County, TX",
-      "title": "Annual Purchase for Octopus Deploy Software Renewal",
-      "description": "Annual Purchase for Octopus Deploy Software Renewal",
-      "agency": "Tarrant County, TX",
-      "state": "TX",
-      "url": "https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1",
-      "naics": "",
-      "psc": "",
-      "set_aside": "F2027057 Addendum 1",
-      "posted_date": "2026-11-20",
-      "due_date": "2026-12-17",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-02",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "ncevp:992092ce-16e5-f111-84ea-001dd80d92a5",
       "source_name": "North Carolina eVP",
       "title": "72-BPBW27032 — UNCW Simulation Lab Technology Upfit",
@@ -2889,7 +2939,7 @@
       "psc": "",
       "set_aside": "",
       "posted_date": "2026-10-26",
-      "due_date": "2026-12-08",
+      "due_date": "2026-12-15",
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-11-11",
@@ -3149,26 +3199,6 @@
       "psc": "",
       "set_aside": "",
       "posted_date": "2026-10-06",
-      "due_date": "",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-10-06",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:83627W0005001",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "Chocolatey Software Renewal",
-      "description": "Chocolatey Software Renewal",
-      "agency": "Finance",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-10-05",
       "due_date": "",
       "it_score": 51,
       "is_new": false,
@@ -3638,26 +3668,6 @@
       ]
     },
     {
-      "id": "buyspeed:www.bidbuy.illinois.gov:27-420DCEO-INTAU-B-54378",
-      "source_name": "BuySpeed — BidBuy (State of Illinois)",
-      "title": "Small Purchase with Sole Source Conditions-FY27-28 TeamMate Software",
-      "description": "Small Purchase with Sole Source Conditions-FY27-28 TeamMate Software",
-      "agency": "CEO - Commerce and Economic Opportunity",
-      "state": "IL",
-      "url": "https://www.bidbuy.illinois.gov/bso/external/bidDetail.sda?docId=27-420DCEO-INTAU-B-54378&external=true&parentUrl=close",
-      "naics": "",
-      "psc": "",
-      "set_aside": "27-420DCEO-INTAU-B-54378",
-      "posted_date": "",
-      "due_date": "2026-12-04",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-02",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "buyspeed:www.bidbuy.illinois.gov:27-557THA-INFOT-B-54244",
       "source_name": "BuySpeed — BidBuy (State of Illinois)",
       "title": "Emergency Notice ProofPoint Software",
@@ -3915,6 +3925,66 @@
       "first_seen": "2026-11-20",
       "matched_keywords": [
         "software"
+      ]
+    },
+    {
+      "id": "caleprocure:3540:0000041104",
+      "source_name": "California Cal eProcure",
+      "title": "0000041104 — RFQ-ITS 0895 Safe Software FME Flow Hosted Premium",
+      "description": "RFQ-ITS 0895 Safe Software FME Flow Hosted Premium | Type: RFx | Contact: Colette Walden colette.walden@fire.ca.gov",
+      "agency": "State of California (BU 3540, fire.ca.gov)",
+      "state": "CA",
+      "url": "https://caleprocure.ca.gov/event/3540/0000041104",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-21",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "caleprocure:7502:0000041092",
+      "source_name": "California Cal eProcure",
+      "title": "0000041092 — IFB #26-0224447 VHSS Cornerstone LMS SaaS",
+      "description": "IFB #26-0224447 VHSS Cornerstone LMS SaaS | Type: RFx | Contact: Jamie Wong jamie.wong@state.ca.gov",
+      "agency": "State of California (BU 7502, state.ca.gov)",
+      "state": "CA",
+      "url": "https://caleprocure.ca.gov/event/7502/0000041092",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2027-01-08",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "saas"
+      ]
+    },
+    {
+      "id": "caleprocure:7502:0000041093",
+      "source_name": "California Cal eProcure",
+      "title": "0000041093 — IFB #26-0225605 VHSS Blackboard LMS SaaS",
+      "description": "IFB #26-0225605 VHSS Blackboard LMS SaaS | Type: RFx | Contact: Jamie Wong jamie.wong@state.ca.gov",
+      "agency": "State of California (BU 7502, state.ca.gov)",
+      "state": "CA",
+      "url": "https://caleprocure.ca.gov/event/7502/0000041093",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2027-01-08",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "saas"
       ]
     },
     {
@@ -4313,7 +4383,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2027-01-19",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "information technology",
@@ -4804,6 +4874,27 @@
       ]
     },
     {
+      "id": "nyscr:2139973",
+      "source_name": "NYS Contract Reporter",
+      "title": "RFP for Sustainability Data Analytics Services",
+      "description": "RFP for Sustainability Data Analytics Services — Location: All work is expected to be performed remotely. — Category: Environmental — Ad type: General",
+      "agency": "Research Foundation of the State University of New York",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2139973",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-10-16",
+      "due_date": "2026-12-11",
+      "it_score": 42,
+      "is_new": false,
+      "first_seen": "2026-11-11",
+      "matched_keywords": [
+        "data",
+        "analytics"
+      ]
+    },
+    {
       "id": "bidlocker:6564",
       "source_name": "Bid Locker — University of Maryland Global Campus",
       "title": "UMGC Solicitation #92303 Custom AI-enabled Content Development",
@@ -5216,7 +5307,7 @@
       "posted_date": "",
       "due_date": "2027-01-08",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "system",
@@ -5279,7 +5370,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2026-12-28",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "information technology"
@@ -5299,7 +5390,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2026-12-15",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "data"
@@ -5486,6 +5577,26 @@
       ]
     },
     {
+      "id": "eeq6-nnwe:1200738",
+      "source_name": "Montgomery County MD — Solicitations",
+      "title": "Inmate phone, tablet, and digital mail services.",
+      "description": "Inmate phone, tablet, and digital mail services.",
+      "agency": "Department of Correction & Rehabilitation",
+      "state": "MD",
+      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
+      "naics": "",
+      "psc": "",
+      "set_aside": "N",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-04",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "digital"
+      ]
+    },
+    {
       "id": "dg92-zbpx:M5-O",
       "source_name": "New York City — City Record (Procurement)",
       "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
@@ -5506,26 +5617,6 @@
       ]
     },
     {
-      "id": "bidnetdirect:maryland/montgomerycounty:1200738",
-      "source_name": "BidNet Direct — Montgomery County, MD",
-      "title": "Inmate phone, tablet, and digital mail services.",
-      "description": "Inmate phone, tablet, and digital mail services.",
-      "agency": "Montgomery County, MD",
-      "state": "MD",
-      "url": "https://www.bidnetdirect.com/maryland/solicitations/open-bids/Inmate-phone-tablet-and-digital-mail-services/0000444818?purchasingGroupId=182876351&origin=2",
-      "naics": "",
-      "psc": "",
-      "set_aside": "1200738",
-      "posted_date": "2026-11-30",
-      "due_date": "2027-01-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "digital"
-      ]
-    },
-    {
       "id": "nyscr:2141245",
       "source_name": "NYS Contract Reporter",
       "title": "NBRC CATALYST FIBER CONSTRUCTION",
@@ -5541,6 +5632,26 @@
       "it_score": 36,
       "is_new": false,
       "first_seen": "2026-11-27",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
+      "id": "nyscr:2141153",
+      "source_name": "NYS Contract Reporter",
+      "title": "IFB# C000684 Atlassian Products and Implementation",
+      "description": "IFB# C000684 Atlassian Products and Implementation — Division: Administration — Category: Information Technology — Ad type: General",
+      "agency": "Financial Services, NYS Dept. of — Administration",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141153",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-11-24",
+      "due_date": "2026-12-29",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-11-24",
       "matched_keywords": [
         "information technology"
       ]
@@ -5578,26 +5689,6 @@
       "set_aside": "General",
       "posted_date": "2026-11-24",
       "due_date": "2026-12-16",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-24",
-      "matched_keywords": [
-        "information technology"
-      ]
-    },
-    {
-      "id": "nyscr:2141153",
-      "source_name": "NYS Contract Reporter",
-      "title": "IFB# C000684 Atlassian Products and Implementation",
-      "description": "IFB# C000684 Atlassian Products and Implementation — Division: Administration — Category: Information Technology — Ad type: General",
-      "agency": "Financial Services, NYS Dept. of — Administration",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141153",
-      "naics": "",
-      "psc": "",
-      "set_aside": "General",
-      "posted_date": "2026-11-24",
-      "due_date": "2026-12-29",
       "it_score": 36,
       "is_new": false,
       "first_seen": "2026-11-24",
@@ -5646,6 +5737,26 @@
       ]
     },
     {
+      "id": "nyscr:2141053",
+      "source_name": "NYS Contract Reporter",
+      "title": "Exclusion Monitoring Services",
+      "description": "Exclusion Monitoring Services — Division: SUNY Upstate Medical University — Location: SUNY Upstate, 750 East Adams St., Syracuse, NY 13210 — Category: Information Technology — Ad type: General",
+      "agency": "State University of New York (SUNY) — SUNY Upstate Medical University",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141053",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-11-20",
+      "due_date": "2027-01-07",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-11-20",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
       "id": "nyscr:2141086",
       "source_name": "NYS Contract Reporter",
       "title": "Audio Visual Equipment for SUNY Geneseo's Sturges Hall",
@@ -5683,26 +5794,6 @@
       "first_seen": "2026-11-20",
       "matched_keywords": [
         "digital"
-      ]
-    },
-    {
-      "id": "nyscr:2141053",
-      "source_name": "NYS Contract Reporter",
-      "title": "Exclusion Monitoring Services",
-      "description": "Exclusion Monitoring Services — Division: SUNY Upstate Medical University — Location: SUNY Upstate, 750 East Adams St., Syracuse, NY 13210 — Category: Information Technology — Ad type: General",
-      "agency": "State University of New York (SUNY) — SUNY Upstate Medical University",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141053",
-      "naics": "",
-      "psc": "",
-      "set_aside": "General",
-      "posted_date": "2026-11-20",
-      "due_date": "2027-01-07",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-20",
-      "matched_keywords": [
-        "information technology"
       ]
     },
     {
@@ -6226,26 +6317,6 @@
       ]
     },
     {
-      "id": "gagpr:PE-66873-NONST-2027-000000042",
-      "source_name": "Georgia Procurement Registry",
-      "title": "PE-66873-NONST-2027-000000042 — RFP TH-2026-03 Managed IT Services",
-      "description": "RFP TH-2026-03 Managed IT Services",
-      "agency": "Tyrone, Town Of",
-      "state": "GA",
-      "url": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=PE-66873-NONST-2027-000000042&sourceSystemType=gpr20",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-01",
-      "due_date": "2026-12-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "it services"
-      ]
-    },
-    {
       "id": "dg92-zbpx:06827W0015001",
       "source_name": "New York City — City Record (Procurement)",
       "title": "DevOps Engineer (IT Production Support)",
@@ -6386,26 +6457,6 @@
       ]
     },
     {
-      "id": "dg92-zbpx:85827B0001",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "Bid Extension: Temporary Personnel Services",
-      "description": "Bid Extension: Temporary Personnel Services",
-      "agency": "Information Technology and Telecommunications",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-10-16",
-      "due_date": "",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-10-16",
-      "matched_keywords": [
-        "information technology"
-      ]
-    },
-    {
       "id": "dg92-zbpx:84127W0017001",
       "source_name": "New York City — City Record (Procurement)",
       "title": "Absolute Control License",
@@ -6423,6 +6474,26 @@
       "first_seen": "2026-10-16",
       "matched_keywords": [
         "license"
+      ]
+    },
+    {
+      "id": "dg92-zbpx:85827B0001",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "Bid Extension: Temporary Personnel Services",
+      "description": "Bid Extension: Temporary Personnel Services",
+      "agency": "Information Technology and Telecommunications",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-10-16",
+      "due_date": "",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-10-16",
+      "matched_keywords": [
+        "information technology"
       ]
     },
     {
@@ -6643,6 +6714,26 @@
       "first_seen": "2026-11-11",
       "matched_keywords": [
         "data"
+      ]
+    },
+    {
+      "id": "vmu2-pnrc:1029633",
+      "source_name": "Montgomery County MD — Open Solicitations (Contracts)",
+      "title": "Recreation Instructor – Practical Technology & AI Education for Seniors",
+      "description": "Recreation Instructor – Practical Technology & AI Education for Seniors",
+      "agency": "Department of Recreation",
+      "state": "MD",
+      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-07-20",
+      "due_date": "2029-08-31",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-09-23",
+      "matched_keywords": [
+        "ai"
       ]
     },
     {
@@ -7099,7 +7190,7 @@
       "posted_date": "",
       "due_date": "2026-12-17",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "portal"
