@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T00:58:38.831605+00:00",
+  "generated_at": "2026-12-08T09:57:57.977756+00:00",
   "counts": {
-    "total": 309,
-    "new": 11
+    "total": 314,
+    "new": 6
   },
   "health": {
     "ok": 53,
@@ -10,14 +10,14 @@
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
-        "ok": true,
-        "count": 28,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 180,
+        "count": 178,
         "error": ""
       },
       {
@@ -70,9 +70,9 @@
       },
       {
         "source": "New York City — Current RFP (MOCS)",
-        "ok": false,
-        "count": 0,
-        "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/bzjf-rmtp.json?%24limit=500&%24order=due_date+DESC"
+        "ok": true,
+        "count": 111,
+        "error": ""
       },
       {
         "source": "New York State — SUCF Advertised Procurements",
@@ -119,7 +119,7 @@
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 44,
+        "count": 43,
         "error": ""
       },
       {
@@ -149,19 +149,19 @@
       {
         "source": "Ionwave",
         "ok": true,
-        "count": 63,
-        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1"
+        "count": 67,
+        "error": "Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Arlington, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://arlington-tx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; City of St. Joseph, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://stjosephmo.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Des Moines, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://dsm.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Dubuque, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofdubuque.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Edmond, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://edmondok.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; Washington County, MD: HTTPError: 429 Client Error: Too Many Requests for url: https://washco-md.ionwave.net/SourcingEvents.aspx?SourceType=1"
       },
       {
         "source": "BuySpeed",
         "ok": true,
-        "count": 1292,
+        "count": 1288,
         "error": ""
       },
       {
         "source": "Ivalua",
         "ok": true,
-        "count": 73,
+        "count": 68,
         "error": ""
       },
       {
@@ -227,7 +227,7 @@
       {
         "source": "Los Angeles County, CA",
         "ok": true,
-        "count": 214,
+        "count": 210,
         "error": ""
       },
       {
@@ -251,7 +251,7 @@
       {
         "source": "NY Power Authority",
         "ok": true,
-        "count": 23,
+        "count": 24,
         "error": ""
       },
       {
@@ -263,19 +263,19 @@
       {
         "source": "NYS Contract Reporter",
         "ok": true,
-        "count": 872,
+        "count": 905,
         "error": ""
       },
       {
         "source": "Washington WEBS",
         "ok": true,
-        "count": 107,
+        "count": 105,
         "error": ""
       },
       {
         "source": "Bid Locker",
         "ok": true,
-        "count": 52,
+        "count": 51,
         "error": ""
       },
       {
@@ -287,8 +287,8 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 118,
-        "error": "City of Springfield, MA: ReadTimeout: HTTPSConnectionPool(host='www.springfield-ma.gov', port=443): Read timed out. (read timeout=30)"
+        "count": 127,
+        "error": ""
       },
       {
         "source": "North Carolina eVP",
@@ -317,7 +317,7 @@
       {
         "source": "California Cal eProcure",
         "ok": true,
-        "count": 354,
+        "count": 351,
         "error": ""
       },
       {
@@ -349,8 +349,8 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 27,
-      "agency_count": 25,
+      "opportunity_count": 28,
+      "agency_count": 26,
       "state_count": 7,
       "states": [
         "CA",
@@ -361,7 +361,7 @@
         "NY",
         "PA"
       ],
-      "demand_score": 82,
+      "demand_score": 85,
       "examples": [
         {
           "title": "280-10-26-0002 — RFP for City of Lexington Permitting and Development Review Software",
@@ -1427,7 +1427,7 @@
       "posted_date": "2026-12-07",
       "due_date": "2026-12-21",
       "it_score": 69,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "software",
@@ -1457,6 +1457,28 @@
         "development",
         "digital",
         "it services"
+      ]
+    },
+    {
+      "id": "nyscr:2141523",
+      "source_name": "NYS Contract Reporter",
+      "title": "Student Engagement Platform/Software",
+      "description": "Student Engagement Platform/Software — Division: SUNY Delhi — Location: 454 Delhi Drive Delhi NY 13753 — Category: Information Technology — Ad type: Discretionary procurements less than $150,000",
+      "agency": "State University of New York (SUNY) — SUNY Delhi",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141523",
+      "naics": "",
+      "psc": "",
+      "set_aside": "Discretionary procurements less than $150,000",
+      "posted_date": "2026-12-08",
+      "due_date": "2027-01-14",
+      "it_score": 63,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "software",
+        "platform",
+        "information technology"
       ]
     },
     {
@@ -1523,28 +1545,6 @@
         "saas",
         "information technology",
         "ai"
-      ]
-    },
-    {
-      "id": "nyscr:2140853",
-      "source_name": "NYS Contract Reporter",
-      "title": "Single Source Cloud based Electronic Glycemic management System (EGMS)",
-      "description": "Single Source Cloud based Electronic Glycemic management System (EGMS) — Division: SUNY Upstate Medical University — Location: 750 E. Adams Street, Syracuse, NY 13210 — Category: Information Technology — Ad type: Notice of sole/single source or procurement exempt from advertising",
-      "agency": "State University of New York (SUNY) — SUNY Upstate Medical University",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2140853",
-      "naics": "",
-      "psc": "",
-      "set_aside": "Notice of sole/single source or procurement exempt from advertising",
-      "posted_date": "2026-11-13",
-      "due_date": "",
-      "it_score": 63,
-      "is_new": false,
-      "first_seen": "2026-11-13",
-      "matched_keywords": [
-        "system",
-        "cloud",
-        "information technology"
       ]
     },
     {
@@ -1658,6 +1658,27 @@
       ]
     },
     {
+      "id": "nyscr:2141532",
+      "source_name": "NYS Contract Reporter",
+      "title": "Campus One Card Solutions Software",
+      "description": "Campus One Card Solutions Software — Note: All bids due on or before January 12, 2027 at 12:00pm — Division: Fashion Institute of Technology — Location: Fashion Institute of Technology — Category: Information Technology — Ad type: General",
+      "agency": "State University of New York (SUNY) — Fashion Institute of Technology",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141532",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-12-08",
+      "due_date": "2027-01-12",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "software",
+        "information technology"
+      ]
+    },
+    {
       "id": "eshn-8t3a:SFGOV~0000012297",
       "source_name": "San Francisco CA — Open Bids",
       "title": "OCA POL| TM3 – Cellebrite Software License Renewal",
@@ -1671,7 +1692,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2026-12-11",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "software",
@@ -2446,7 +2467,7 @@
       "posted_date": "2026-12-07",
       "due_date": "2026-12-22",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "software"
@@ -2486,7 +2507,7 @@
       "posted_date": "2026-12-03",
       "due_date": "2026-12-10",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "software"
@@ -4308,7 +4329,7 @@
       "posted_date": "2026-12-07",
       "due_date": "",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "web",
@@ -4371,7 +4392,7 @@
       "posted_date": "2026-12-02",
       "due_date": "2026-12-16",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "data",
@@ -5064,7 +5085,7 @@
       "posted_date": "",
       "due_date": "2026-12-21",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "system",
@@ -5303,6 +5324,66 @@
       ]
     },
     {
+      "id": "nyscr:2141414",
+      "source_name": "NYS Contract Reporter",
+      "title": "RFP 27902 Targeted Violence Risk Monitoring",
+      "description": "RFP 27902 Targeted Violence Risk Monitoring — Division: Administration & Finance — Category: Information Technology — Ad type: General",
+      "agency": "Homeland Security and Emergency Services, NYS Division of — Administration & Finance",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141414",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-12-08",
+      "due_date": "2027-01-26",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
+      "id": "nyscr:2141502",
+      "source_name": "NYS Contract Reporter",
+      "title": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY",
+      "description": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY — Division: Property Department — Location: East Niagara Street, City of Tonawanda, NY — Category: Real Property, Office, Hotel, Conferences & Meeting Space — Ad type: General",
+      "agency": "Niagara Frontier Transportation Authority — Property Department",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141502",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-12-08",
+      "due_date": "2026-12-30",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "license"
+      ]
+    },
+    {
+      "id": "nyscr:2141527",
+      "source_name": "NYS Contract Reporter",
+      "title": "Cyber Security Risk Management",
+      "description": "Cyber Security Risk Management — Division: Office for Health Information Technology Transformation — Category: Information Technology — Ad type: MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
+      "agency": "Health, NYS Dept. of — Office for Health Information Technology Transformation",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141527",
+      "naics": "",
+      "psc": "",
+      "set_aside": "MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
+      "posted_date": "2026-12-08",
+      "due_date": "2026-12-30",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
       "id": "oraclefusion:eims.fa.us2.oraclecloud.com:18409-27-2",
       "source_name": "Oracle Fusion — City of Jacksonville",
       "title": "Jacksonville Public Library Reference Solutions Database",
@@ -5316,7 +5397,7 @@
       "posted_date": "2026-12-07",
       "due_date": "2026-12-11",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "database"
@@ -5336,7 +5417,7 @@
       "posted_date": "2026-12-07",
       "due_date": "",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "information technology"
@@ -5583,26 +5664,6 @@
       ]
     },
     {
-      "id": "eeq6-nnwe:1200738",
-      "source_name": "Montgomery County MD — Solicitations",
-      "title": "Inmate phone, tablet, and digital mail services.",
-      "description": "Inmate phone, tablet, and digital mail services.",
-      "agency": "Department of Correction & Rehabilitation",
-      "state": "MD",
-      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
-      "naics": "",
-      "psc": "",
-      "set_aside": "N",
-      "posted_date": "2026-11-30",
-      "due_date": "2027-01-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "digital"
-      ]
-    },
-    {
       "id": "dg92-zbpx:M5-O",
       "source_name": "New York City — City Record (Procurement)",
       "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
@@ -5620,6 +5681,26 @@
       "first_seen": "2026-12-01",
       "matched_keywords": [
         "license"
+      ]
+    },
+    {
+      "id": "bidnetdirect:maryland/montgomerycounty:1200738",
+      "source_name": "BidNet Direct — Montgomery County, MD",
+      "title": "Inmate phone, tablet, and digital mail services.",
+      "description": "Inmate phone, tablet, and digital mail services.",
+      "agency": "Montgomery County, MD",
+      "state": "MD",
+      "url": "https://www.bidnetdirect.com/maryland/solicitations/open-bids/Inmate-phone-tablet-and-digital-mail-services/0000444818?purchasingGroupId=182876351&origin=2",
+      "naics": "",
+      "psc": "",
+      "set_aside": "1200738",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-04",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "digital"
       ]
     },
     {
@@ -6603,6 +6684,26 @@
       ]
     },
     {
+      "id": "ionwave:nevada:RFP 2026-024 Addendum 4",
+      "source_name": "Ionwave — State of Nevada, NV",
+      "title": "Customer Portal &amp; AMI Technology",
+      "description": "Customer Portal &amp; AMI Technology",
+      "agency": "State of Nevada, NV",
+      "state": "NV",
+      "url": "https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1",
+      "naics": "",
+      "psc": "",
+      "set_aside": "RFP 2026-024 Addendum 4",
+      "posted_date": "2026-09-21",
+      "due_date": "2026-12-17",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "portal"
+      ]
+    },
+    {
       "id": "opengov:seattle:303505",
       "source_name": "OpenGov — City of Seattle, WA",
       "title": "Request Seawall Data Room Access",
@@ -6856,7 +6957,7 @@
       "posted_date": "",
       "due_date": "2027-01-13",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "license"
@@ -7136,7 +7237,7 @@
       "posted_date": "",
       "due_date": "2026-12-14",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "license"
