@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-13T11:49:26.058843+00:00",
+  "generated_at": "2026-12-14T02:51:28.691297+00:00",
   "counts": {
-    "total": 300,
-    "new": 2
+    "total": 302,
+    "new": 0
   },
   "health": {
-    "ok": 52,
+    "ok": 55,
     "total": 56,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
-        "ok": false,
-        "count": 0,
-        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "ok": true,
+        "count": 26,
+        "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 164,
+        "count": 168,
         "error": ""
       },
       {
@@ -102,7 +102,7 @@
         "source": "SAM.gov (Federal)",
         "ok": false,
         "count": 0,
-        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F10%2F2026&postedTo=12%2F13%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
+        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F11%2F2026&postedTo=12%2F14%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
       },
       {
         "source": "PlanetBids",
@@ -119,7 +119,7 @@
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": ""
       },
       {
@@ -155,13 +155,13 @@
       {
         "source": "BuySpeed",
         "ok": true,
-        "count": 1257,
+        "count": 1256,
         "error": ""
       },
       {
         "source": "Ivalua",
         "ok": true,
-        "count": 65,
+        "count": 64,
         "error": ""
       },
       {
@@ -232,9 +232,9 @@
       },
       {
         "source": "Tennessee Central Procurement Office",
-        "ok": false,
-        "count": 0,
-        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "ok": true,
+        "count": 32,
+        "error": ""
       },
       {
         "source": "Atlanta Regional Commission, GA",
@@ -288,7 +288,7 @@
         "source": "Custom bid pages",
         "ok": true,
         "count": 119,
-        "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "error": ""
       },
       {
         "source": "North Carolina eVP",
@@ -328,9 +328,9 @@
       },
       {
         "source": "City of Austin, TX",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='financeonline.austintexas.gov', port=443): Read timed out. (read timeout=60)"
+        "ok": true,
+        "count": 16,
+        "error": ""
       },
       {
         "source": "Illinois Higher Ed Procurement Bulletin",
@@ -457,6 +457,86 @@
       ]
     },
     {
+      "name": "ERP / Finance / HR",
+      "opportunity_count": 7,
+      "agency_count": 7,
+      "state_count": 6,
+      "states": [
+        "IL",
+        "NC",
+        "NV",
+        "NY",
+        "TN",
+        "TX"
+      ],
+      "demand_score": 27,
+      "examples": [
+        {
+          "title": "Software and Implementation Services For an Enterprise Resource Planning (ERP) and Utility Billing Software Systems Environment",
+          "agency": "PlanetBids portal 40669 (NV)",
+          "state": "NV",
+          "url": "https://vendors.planetbids.com/portal/40669/bo/bo-detail/148874",
+          "due_date": "2027-01-08",
+          "it_score": 98,
+          "source_name": "PlanetBids — PlanetBids portal 40669 (NV)"
+        },
+        {
+          "title": "RFP 31701-03834 — ERP System",
+          "agency": "State of Tennessee — Central Procurement Office",
+          "state": "TN",
+          "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/rfp-updates/31701-03834/RFP_31701-03834_Solicitation_Notice_(CONFIDENTIAL).pdf",
+          "due_date": "2027-03-04",
+          "it_score": 57,
+          "source_name": "Tennessee Central Procurement Office"
+        },
+        {
+          "title": "TIMEKEEPING SOFTWARE RENEWAL",
+          "agency": "Westchester County, NY",
+          "state": "NY",
+          "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/TIMEKEEPING-SOFTWARE-RENEWAL/0000444243?purchasingGroupId=8411151&origin=2",
+          "due_date": "2026-12-17",
+          "it_score": 51,
+          "source_name": "BidNet Direct — Westchester County, NY"
+        },
+        {
+          "title": "ERP Implementation Partner",
+          "agency": "Durham City & County, NC",
+          "state": "NC",
+          "url": "https://www.bidnetdirect.com/north-carolina/solicitations/open-bids/ERP-Implementation-Partner/0000443544?purchasingGroupId=6605801&origin=2",
+          "due_date": "2027-01-21",
+          "it_score": 51,
+          "source_name": "BidNet Direct — Durham City & County, NC"
+        },
+        {
+          "title": "RFP - Enterprise Resource Planning (ERP) Solution, Implementation and Support Services for Harris County",
+          "agency": "Harris County, TX",
+          "state": "TX",
+          "url": "https://harriscountytx.bonfirehub.com/opportunities/252813",
+          "due_date": "2027-01-04",
+          "it_score": 51,
+          "source_name": "Bonfire — Harris County, TX"
+        },
+        {
+          "title": "ERP Production Support RFP",
+          "agency": "DoIT - Department of Innovation and Technology",
+          "state": "IL",
+          "url": "https://www.bidbuy.illinois.gov/bso/external/bidDetail.sda?docId=26-448DOIT-INFOT-B-53319&external=true&parentUrl=close",
+          "due_date": "2027-01-07",
+          "it_score": 51,
+          "source_name": "BuySpeed — BidBuy (State of Illinois)"
+        },
+        {
+          "title": "Oracle Fusion Cloud Services Payroll and HR Support",
+          "agency": "City of Winston-Salem, NC",
+          "state": "NC",
+          "url": "https://www.cityofws.org/bids.aspx?bidID=1384",
+          "due_date": "2026-12-16",
+          "it_score": 51,
+          "source_name": "CivicPlus Bids — City of Winston-Salem, NC"
+        }
+      ]
+    },
+    {
       "name": "Cloud Migration & Modernization",
       "opportunity_count": 7,
       "agency_count": 6,
@@ -533,76 +613,6 @@
           "due_date": "2026-12-29",
           "it_score": 36,
           "source_name": "JAGGAER — State of Iowa (DAS)"
-        }
-      ]
-    },
-    {
-      "name": "ERP / Finance / HR",
-      "opportunity_count": 6,
-      "agency_count": 6,
-      "state_count": 5,
-      "states": [
-        "IL",
-        "NC",
-        "NV",
-        "NY",
-        "TX"
-      ],
-      "demand_score": 23,
-      "examples": [
-        {
-          "title": "Software and Implementation Services For an Enterprise Resource Planning (ERP) and Utility Billing Software Systems Environment",
-          "agency": "PlanetBids portal 40669 (NV)",
-          "state": "NV",
-          "url": "https://vendors.planetbids.com/portal/40669/bo/bo-detail/148874",
-          "due_date": "2027-01-08",
-          "it_score": 98,
-          "source_name": "PlanetBids — PlanetBids portal 40669 (NV)"
-        },
-        {
-          "title": "TIMEKEEPING SOFTWARE RENEWAL",
-          "agency": "Westchester County, NY",
-          "state": "NY",
-          "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/TIMEKEEPING-SOFTWARE-RENEWAL/0000444243?purchasingGroupId=8411151&origin=2",
-          "due_date": "2026-12-17",
-          "it_score": 51,
-          "source_name": "BidNet Direct — Westchester County, NY"
-        },
-        {
-          "title": "ERP Implementation Partner",
-          "agency": "Durham City & County, NC",
-          "state": "NC",
-          "url": "https://www.bidnetdirect.com/north-carolina/solicitations/open-bids/ERP-Implementation-Partner/0000443544?purchasingGroupId=6605801&origin=2",
-          "due_date": "2027-01-21",
-          "it_score": 51,
-          "source_name": "BidNet Direct — Durham City & County, NC"
-        },
-        {
-          "title": "RFP - Enterprise Resource Planning (ERP) Solution, Implementation and Support Services for Harris County",
-          "agency": "Harris County, TX",
-          "state": "TX",
-          "url": "https://harriscountytx.bonfirehub.com/opportunities/252813",
-          "due_date": "2027-01-04",
-          "it_score": 51,
-          "source_name": "Bonfire — Harris County, TX"
-        },
-        {
-          "title": "ERP Production Support RFP",
-          "agency": "DoIT - Department of Innovation and Technology",
-          "state": "IL",
-          "url": "https://www.bidbuy.illinois.gov/bso/external/bidDetail.sda?docId=26-448DOIT-INFOT-B-53319&external=true&parentUrl=close",
-          "due_date": "2027-01-07",
-          "it_score": 51,
-          "source_name": "BuySpeed — BidBuy (State of Illinois)"
-        },
-        {
-          "title": "Oracle Fusion Cloud Services Payroll and HR Support",
-          "agency": "City of Winston-Salem, NC",
-          "state": "NC",
-          "url": "https://www.cityofws.org/bids.aspx?bidID=1384",
-          "due_date": "2026-12-16",
-          "it_score": 51,
-          "source_name": "CivicPlus Bids — City of Winston-Salem, NC"
         }
       ]
     },
@@ -1110,6 +1120,28 @@
         "software",
         "systems",
         "erp"
+      ]
+    },
+    {
+      "id": "austintx:144336",
+      "source_name": "City of Austin, TX",
+      "title": "RFP 1100 TLG3015 — Customer Relationship Management (CRM) Software Solution",
+      "description": "The goal of this project is to replace the current SaaS Customer Relationship Management (CRM) System to a more innovative solution that will allow Austin 3-1-1 to provide a high level of service & support to the residents of City of Austin.",
+      "agency": "City of Austin, TX",
+      "state": "TX",
+      "url": "https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=144336",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-17",
+      "it_score": 93,
+      "is_new": false,
+      "first_seen": "2026-11-11",
+      "matched_keywords": [
+        "software",
+        "saas",
+        "crm"
       ]
     },
     {
@@ -1817,6 +1849,27 @@
       "matched_keywords": [
         "integration",
         "gis"
+      ]
+    },
+    {
+      "id": "tncpo:31701-03834",
+      "source_name": "Tennessee Central Procurement Office",
+      "title": "RFP 31701-03834 — ERP System",
+      "description": "ERP System",
+      "agency": "State of Tennessee — Central Procurement Office",
+      "state": "TN",
+      "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/rfp-updates/31701-03834/RFP_31701-03834_Solicitation_Notice_(CONFIDENTIAL).pdf",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-19",
+      "due_date": "2027-03-04",
+      "it_score": 57,
+      "is_new": false,
+      "first_seen": "2026-11-21",
+      "matched_keywords": [
+        "system",
+        "erp"
       ]
     },
     {
@@ -2559,7 +2612,7 @@
       "posted_date": "2026-12-09",
       "due_date": "2027-01-07",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-13",
       "matched_keywords": [
         "cloud"
@@ -2639,7 +2692,7 @@
       "posted_date": "2026-12-08",
       "due_date": "2026-12-22",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-13",
       "matched_keywords": [
         "software"
@@ -5733,6 +5786,26 @@
       ]
     },
     {
+      "id": "eeq6-nnwe:1200738",
+      "source_name": "Montgomery County MD — Solicitations",
+      "title": "Inmate phone, tablet, and digital mail services.",
+      "description": "Inmate phone, tablet, and digital mail services.",
+      "agency": "Department of Correction & Rehabilitation",
+      "state": "MD",
+      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
+      "naics": "",
+      "psc": "",
+      "set_aside": "N",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-04",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "digital"
+      ]
+    },
+    {
       "id": "dg92-zbpx:M5-O",
       "source_name": "New York City — City Record (Procurement)",
       "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
@@ -5750,26 +5823,6 @@
       "first_seen": "2026-12-01",
       "matched_keywords": [
         "license"
-      ]
-    },
-    {
-      "id": "bidnetdirect:maryland/montgomerycounty:1200738",
-      "source_name": "BidNet Direct — Montgomery County, MD",
-      "title": "Inmate phone, tablet, and digital mail services.",
-      "description": "Inmate phone, tablet, and digital mail services.",
-      "agency": "Montgomery County, MD",
-      "state": "MD",
-      "url": "https://www.bidnetdirect.com/maryland/solicitations/open-bids/Inmate-phone-tablet-and-digital-mail-services/0000444818?purchasingGroupId=182876351&origin=2",
-      "naics": "",
-      "psc": "",
-      "set_aside": "1200738",
-      "posted_date": "2026-11-30",
-      "due_date": "2027-01-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "digital"
       ]
     },
     {
