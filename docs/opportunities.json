@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T16:30:18.141678+00:00",
+  "generated_at": "2026-12-21T04:05:12.175792+00:00",
   "counts": {
-    "total": 277,
+    "total": 268,
     "new": 0
   },
   "health": {
-    "ok": 51,
+    "ok": 49,
     "total": 56,
     "sources": [
       {
@@ -16,9 +16,9 @@
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
-        "ok": false,
-        "count": 0,
-        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "ok": true,
+        "count": 161,
+        "error": ""
       },
       {
         "source": "San Francisco CA — Open Bids",
@@ -46,9 +46,9 @@
       },
       {
         "source": "Baton Rouge LA — Bid Openings",
-        "ok": true,
-        "count": 500,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='data.brla.gov', port=443): Read timed out. (read timeout=45)"
       },
       {
         "source": "Texas — Spot Bid Fair FY2026",
@@ -66,7 +66,7 @@
         "source": "New York City — City Record (Procurement)",
         "ok": false,
         "count": 0,
-        "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "error": "ReadTimeout: HTTPSConnectionPool(host='data.cityofnewyork.us', port=443): Read timed out. (read timeout=45)"
       },
       {
         "source": "New York City — Current RFP (MOCS)",
@@ -82,9 +82,9 @@
       },
       {
         "source": "Delaware — Open Bids (Statewide)",
-        "ok": true,
-        "count": 35,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Montgomery County MD — Open Solicitations (Contracts)",
@@ -102,7 +102,7 @@
         "source": "SAM.gov (Federal)",
         "ok": false,
         "count": 0,
-        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F17%2F2026&postedTo=12%2F20%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
+        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F18%2F2026&postedTo=12%2F21%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
       },
       {
         "source": "PlanetBids",
@@ -149,8 +149,8 @@
       {
         "source": "Ionwave",
         "ok": true,
-        "count": 48,
-        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; Tarrant County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Arlington, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://arlington-tx.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; City of St. Joseph, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://stjosephmo.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Des Moines, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://dsm.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Dubuque, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofdubuque.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Edmond, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://edmondok.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1; Washington County, MD: HTTPError: 429 Client Error: Too Many Requests for url: https://washco-md.ionwave.net/SourcingEvents.aspx?SourceType=1"
+        "count": 41,
+        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; Tarrant County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Arlington, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://arlington-tx.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; City of St. Joseph, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://stjosephmo.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Des Moines, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://dsm.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Dubuque, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofdubuque.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Edmond, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://edmondok.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1; Washington County, MD: HTTPError: 429 Client Error: Too Many Requests for url: https://washco-md.ionwave.net/SourcingEvents.aspx?SourceType=1"
       },
       {
         "source": "BuySpeed",
@@ -287,8 +287,8 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 104,
-        "error": "Northampton County, PA: ConnectTimeout: HTTPSConnectionPool(host='www.norcopa.gov', port=443): Max retries exceeded with url: /current-rfps (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.norcopa.gov', port=443) at 0x7f0e9ad5c6e0>, 'Connection to www.norcopa.gov timed out. (connect timeout=30)')); Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "count": 114,
+        "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "source": "North Carolina eVP",
@@ -316,14 +316,14 @@
       },
       {
         "source": "California Cal eProcure",
-        "ok": true,
-        "count": 330,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://caleprocure.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/AUC_MANAGE_BIDS.AUC_RESP_INQ_AUC.GBL?Page=AUC_RESP_INQ_AUC&Action=U"
       },
       {
         "source": "State of Iowa — Bid Opportunities",
         "ok": true,
-        "count": 37,
+        "count": 38,
         "error": ""
       },
       {
@@ -374,6 +374,15 @@
           "due_date": "2026-12-31",
           "it_score": 63,
           "source_name": "CivicPlus Bids — City of Trenton, NJ"
+        },
+        {
+          "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
+          "agency": "Los Angeles County",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000q2CnBIAU",
+          "due_date": "2026-12-29",
+          "it_score": 57,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
         },
         {
           "title": "CGI Advantage HRM 4.x Software License",
@@ -439,15 +448,6 @@
           "source_name": "Los Angeles County, CA"
         },
         {
-          "title": "5927*33 — CSIBridge Advanced with Rating Maintenance - Cloud License",
-          "agency": "State of California (BU 2660, dot.ca.gov)",
-          "state": "CA",
-          "url": "https://caleprocure.ca.gov/event/2660/5927*33",
-          "due_date": "2026-12-22",
-          "it_score": 57,
-          "source_name": "California Cal eProcure"
-        },
-        {
           "title": "Pet Licensing Solution",
           "agency": "Multnomah County, OR",
           "state": "OR",
@@ -459,81 +459,71 @@
       ]
     },
     {
-      "name": "Cloud Migration & Modernization",
-      "opportunity_count": 7,
+      "name": "Records & Document Management (ECM)",
+      "opportunity_count": 6,
       "agency_count": 6,
-      "state_count": 5,
+      "state_count": 4,
       "states": [
         "CA",
-        "IA",
-        "MA",
+        "FL",
         "NC",
-        "PA"
+        "NY"
       ],
-      "demand_score": 23,
+      "demand_score": 22,
       "examples": [
         {
-          "title": "RFI - CASE MANAGEMENT SYSTEM (CMS) MODERNIZATION",
-          "agency": "San Diego County, CA",
-          "state": "CA",
-          "url": "https://sdbuynet.sandiegocounty.gov/page.aspx/en/bpm/process_manage_extranet/13799",
-          "due_date": "2027-01-29",
-          "it_score": 84,
-          "source_name": "Ivalua — San Diego County, CA"
-        },
-        {
-          "title": "RFP #6 FY27 Ellucian Colleague SaaS Discovery and Migration Planning",
-          "agency": "PennBid (Pennsylvania local governments)",
-          "state": "PA",
-          "url": "https://pennbid.bonfirehub.com/opportunities/262883",
-          "due_date": "2027-01-08",
-          "it_score": 72,
-          "source_name": "Bonfire — PennBid (Pennsylvania local governments)"
-        },
-        {
-          "title": "0000041010 — RFI 26-209: Firearms Information Technology Systems Modernization (FITSM) - Solutions Integrator",
-          "agency": "State of California (BU 0820)",
-          "state": "CA",
-          "url": "https://caleprocure.ca.gov/event/0820/0000041010",
-          "due_date": "2027-01-08",
+          "title": "Veterinary Digital Radiography Imaging System",
+          "agency": "Clay County",
+          "state": "FL",
+          "url": "https://procurement.opengov.com/portal/claycounty/projects/322769",
+          "due_date": "2027-01-11",
           "it_score": 63,
-          "source_name": "California Cal eProcure"
+          "source_name": "OpenGov — Clay County, FL"
         },
         {
-          "title": "Doc2368613919 — RFP Lite 41-900311 -- Statewide Resiliency and Disaster Recovery Modernization",
-          "agency": "DEPARTMENT OF INFORMATION TECHNOLOGY",
-          "state": "NC",
-          "url": "https://evp.nc.gov/solicitations/details/?id=6813cbe7-82e7-f111-84e9-001dd80bcb64",
-          "due_date": "2026-12-30",
+          "title": "Electronic Document Management System (EDMS) Replacement",
+          "agency": "Ulster County, NY",
+          "state": "NY",
+          "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/Electronic-Document-Management-System-EDMS-Replacement/0000446849?purchasingGroupId=8411151&origin=2",
+          "due_date": "2027-01-15",
           "it_score": 57,
-          "source_name": "North Carolina eVP"
+          "source_name": "BidNet Direct — Ulster County, NY"
         },
         {
-          "title": "Parcel Migration and Cleanup (eITD-2027-01-07)",
-          "agency": "PennBid (Pennsylvania local governments)",
-          "state": "PA",
-          "url": "https://pennbid.bonfirehub.com/opportunities/265430",
-          "due_date": "2027-01-07",
+          "title": "Technical Consultant - Oracle Financials & Document Management Support",
+          "agency": "Criminal Justice Services, NYS Division of — Purchasing",
+          "state": "NY",
+          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2140946",
+          "due_date": "2026-12-21",
+          "it_score": 57,
+          "source_name": "NYS Contract Reporter"
+        },
+        {
+          "title": "Laserfiche Licensing",
+          "agency": "City of Winston-Salem, NC",
+          "state": "NC",
+          "url": "https://www.cityofws.org/bids.aspx?bidID=1409",
+          "due_date": "2027-01-05",
           "it_score": 51,
-          "source_name": "Bonfire — PennBid (Pennsylvania local governments)"
+          "source_name": "CivicPlus Bids — City of Winston-Salem, NC"
         },
         {
-          "title": "FoxPro Migration - Open",
-          "agency": "Executive Office for Administration and Finance",
-          "state": "MA",
-          "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1003-EOAS-EOAS-135643&external=true&parentUrl=close",
-          "due_date": "2027-01-04",
-          "it_score": 51,
-          "source_name": "BuySpeed — COMMBUYS (Massachusetts)"
-        },
-        {
-          "title": "Camp Dodge S50 and S51 Modernize Lighting",
-          "agency": "State of Iowa (DAS)",
-          "state": "IA",
-          "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=DASIowa",
-          "due_date": "2026-12-29",
+          "title": "GCS-10637-S - REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES - Closing: Continuous",
+          "agency": "Los Angeles County",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000c2b0oIAA",
+          "due_date": "2028-04-01",
           "it_score": 36,
-          "source_name": "JAGGAER — State of Iowa (DAS)"
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "GCS-10637-S — REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES",
+          "agency": "Los Angeles County — Internal Services",
+          "state": "CA",
+          "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=GCS-10637-S",
+          "due_date": "",
+          "it_score": 36,
+          "source_name": "Los Angeles County, CA"
         }
       ]
     },
@@ -607,62 +597,72 @@
       ]
     },
     {
-      "name": "Records & Document Management (ECM)",
-      "opportunity_count": 5,
+      "name": "Cloud Migration & Modernization",
+      "opportunity_count": 6,
       "agency_count": 5,
-      "state_count": 4,
+      "state_count": 5,
       "states": [
         "CA",
-        "FL",
+        "IA",
+        "MA",
         "NC",
-        "NY"
+        "PA"
       ],
-      "demand_score": 19,
+      "demand_score": 20,
       "examples": [
         {
-          "title": "Veterinary Digital Radiography Imaging System",
-          "agency": "Clay County",
-          "state": "FL",
-          "url": "https://procurement.opengov.com/portal/claycounty/projects/322769",
-          "due_date": "2027-01-11",
-          "it_score": 63,
-          "source_name": "OpenGov — Clay County, FL"
-        },
-        {
-          "title": "Electronic Document Management System (EDMS) Replacement",
-          "agency": "Ulster County, NY",
-          "state": "NY",
-          "url": "https://www.bidnetdirect.com/new-york/solicitations/open-bids/Electronic-Document-Management-System-EDMS-Replacement/0000446849?purchasingGroupId=8411151&origin=2",
-          "due_date": "2027-01-15",
-          "it_score": 57,
-          "source_name": "BidNet Direct — Ulster County, NY"
-        },
-        {
-          "title": "Technical Consultant - Oracle Financials & Document Management Support",
-          "agency": "Criminal Justice Services, NYS Division of — Purchasing",
-          "state": "NY",
-          "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2140946",
-          "due_date": "2026-12-21",
-          "it_score": 57,
-          "source_name": "NYS Contract Reporter"
-        },
-        {
-          "title": "Laserfiche Licensing",
-          "agency": "City of Winston-Salem, NC",
-          "state": "NC",
-          "url": "https://www.cityofws.org/bids.aspx?bidID=1409",
-          "due_date": "2027-01-05",
-          "it_score": 51,
-          "source_name": "CivicPlus Bids — City of Winston-Salem, NC"
-        },
-        {
-          "title": "GCS-10637-S — REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES",
-          "agency": "Los Angeles County — Internal Services",
+          "title": "RFI - CASE MANAGEMENT SYSTEM (CMS) MODERNIZATION",
+          "agency": "San Diego County, CA",
           "state": "CA",
-          "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=GCS-10637-S",
-          "due_date": "",
+          "url": "https://sdbuynet.sandiegocounty.gov/page.aspx/en/bpm/process_manage_extranet/13799",
+          "due_date": "2027-01-29",
+          "it_score": 84,
+          "source_name": "Ivalua — San Diego County, CA"
+        },
+        {
+          "title": "RFP #6 FY27 Ellucian Colleague SaaS Discovery and Migration Planning",
+          "agency": "PennBid (Pennsylvania local governments)",
+          "state": "PA",
+          "url": "https://pennbid.bonfirehub.com/opportunities/262883",
+          "due_date": "2027-01-08",
+          "it_score": 72,
+          "source_name": "Bonfire — PennBid (Pennsylvania local governments)"
+        },
+        {
+          "title": "Doc2368613919 — RFP Lite 41-900311 -- Statewide Resiliency and Disaster Recovery Modernization",
+          "agency": "DEPARTMENT OF INFORMATION TECHNOLOGY",
+          "state": "NC",
+          "url": "https://evp.nc.gov/solicitations/details/?id=6813cbe7-82e7-f111-84e9-001dd80bcb64",
+          "due_date": "2026-12-30",
+          "it_score": 57,
+          "source_name": "North Carolina eVP"
+        },
+        {
+          "title": "Parcel Migration and Cleanup (eITD-2027-01-07)",
+          "agency": "PennBid (Pennsylvania local governments)",
+          "state": "PA",
+          "url": "https://pennbid.bonfirehub.com/opportunities/265430",
+          "due_date": "2027-01-07",
+          "it_score": 51,
+          "source_name": "Bonfire — PennBid (Pennsylvania local governments)"
+        },
+        {
+          "title": "FoxPro Migration - Open",
+          "agency": "Executive Office for Administration and Finance",
+          "state": "MA",
+          "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1003-EOAS-EOAS-135643&external=true&parentUrl=close",
+          "due_date": "2027-01-04",
+          "it_score": 51,
+          "source_name": "BuySpeed — COMMBUYS (Massachusetts)"
+        },
+        {
+          "title": "Camp Dodge S50 and S51 Modernize Lighting",
+          "agency": "State of Iowa (DAS)",
+          "state": "IA",
+          "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=DASIowa",
+          "due_date": "2026-12-29",
           "it_score": 36,
-          "source_name": "Los Angeles County, CA"
+          "source_name": "JAGGAER — State of Iowa (DAS)"
         }
       ]
     },
@@ -1648,69 +1648,24 @@
       ]
     },
     {
-      "id": "caleprocure:7920:0000041187",
-      "source_name": "California Cal eProcure",
-      "title": "0000041187 — RFO Cloud and AI Developer",
-      "description": "RFO Cloud and AI Developer | Type: RFx | Contact: Ryan Zelachoski rzelachoski@calstrs.com",
-      "agency": "State of California (BU 7920, calstrs.com)",
+      "id": "hf3r-utnq:233593",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200416 - 27-0252-ACQUIA CLOUD PLATFORM RENEWAL - BRAND SPECIFIC - Closing: 12/23/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
       "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/7920/0000041187",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qBtzLIAS",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-30",
-      "it_score": 63,
+      "posted_date": "2026-12-19",
+      "due_date": "2026-12-23",
+      "it_score": 57,
       "is_new": false,
-      "first_seen": "2026-12-16",
+      "first_seen": "2026-12-20",
       "matched_keywords": [
         "cloud",
-        "developer",
-        "ai"
-      ]
-    },
-    {
-      "id": "caleprocure:0820:0000041010",
-      "source_name": "California Cal eProcure",
-      "title": "0000041010 — RFI 26-209: Firearms Information Technology Systems Modernization (FITSM) - Solutions Integrator",
-      "description": "RFI 26-209: Firearms Information Technology Systems Modernization (FITSM) - Solutions Integrator | Type: RFx",
-      "agency": "State of California (BU 0820)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/0820/0000041010",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-08",
-      "it_score": 63,
-      "is_new": false,
-      "first_seen": "2026-11-24",
-      "matched_keywords": [
-        "systems",
-        "modernization",
-        "information technology"
-      ]
-    },
-    {
-      "id": "caleprocure:0515:0000039767",
-      "source_name": "California Cal eProcure",
-      "title": "0000039767 — Homeless Data Integration System - Maintenance and Operations (HDIS - M&O)",
-      "description": "Homeless Data Integration System - Maintenance and Operations (HDIS - M&O) | Type: RFx | Contact: Hashmat Mohmand hashmat.mohmand@state.ca.gov",
-      "agency": "State of California (BU 0515, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/0515/0000039767",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-06-04",
-      "it_score": 63,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "system",
-        "integration",
-        "data"
+        "platform"
       ]
     },
     {
@@ -1795,6 +1750,27 @@
       "matched_keywords": [
         "system",
         "document management"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233525",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000q2CnBIAU",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-16",
+      "due_date": "2026-12-29",
+      "it_score": 57,
+      "is_new": false,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "software",
+        "license"
       ]
     },
     {
@@ -2407,69 +2383,6 @@
       ]
     },
     {
-      "id": "caleprocure:2660:5927*33",
-      "source_name": "California Cal eProcure",
-      "title": "5927*33 — CSIBridge Advanced with Rating Maintenance - Cloud License",
-      "description": "CSIBridge Advanced with Rating Maintenance - Cloud License | Type: RFx | Contact: Karen Ho karen.ho@dot.ca.gov",
-      "agency": "State of California (BU 2660, dot.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/2660/5927*33",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-22",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-05",
-      "matched_keywords": [
-        "cloud",
-        "license"
-      ]
-    },
-    {
-      "id": "caleprocure:5225:0000041095",
-      "source_name": "California Cal eProcure",
-      "title": "0000041095 — CDCR PR 10862637 -BLUE PRISM DIGITAL WORKFORCE [SAAS]",
-      "description": "CDCR PR 10862637 -BLUE PRISM DIGITAL WORKFORCE [SAAS] | Type: RFx | Contact: Robin Ramirez robin.ramirez@cdcr.ca.gov",
-      "agency": "State of California (BU 5225, cdcr.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/5225/0000041095",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-23",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "saas",
-        "digital"
-      ]
-    },
-    {
-      "id": "caleprocure:7730:0000040877",
-      "source_name": "California Cal eProcure",
-      "title": "0000040877 — IFB FTB-2627-00911 Genesys Software Subscriptions and Application Support Services",
-      "description": "IFB FTB-2627-00911 Genesys Software Subscriptions and Application Support Services | Type: RFx | Contact: Tanita Guereca tanita.guereca@ftb.ca.gov",
-      "agency": "State of California (BU 7730, ftb.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/7730/0000040877",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-31",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "software",
-        "application"
-      ]
-    },
-    {
       "id": "planetbids:29959:149150",
       "source_name": "PlanetBids — City of Santa Barbara, CA",
       "title": "City TV Portable Production System (Flypack) Upgrade",
@@ -2630,6 +2543,46 @@
       ]
     },
     {
+      "id": "hf3r-utnq:233503",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200404 - DOCUMENT REDACTION SOFTWARE - Closing: 12/30/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pyffdIAA",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2026-12-30",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233502",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "90935 Source-to-Pay(S2P) Software, Implementation,and Support Services",
+      "description": "Personal Services",
+      "agency": "Water & Power",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pxRN1IAM",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2027-02-02",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
       "id": "bidnetdirect:new-york/westchester-county-purchasing:SSN-WCSS26084",
       "source_name": "BidNet Direct — Westchester County, NY",
       "title": "PROPOSED SOLE SOURCE AWARD: ASSET MANAGEMENT SOFTWARE SUPPORT",
@@ -2745,6 +2698,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233470",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200397 - CYBERARK CONJUR ENTERPRISE SOFTWARE DISASTER RECOVERY (DR) - Closing: 12/29/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pojSnIAI",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-11",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-11",
       "matched_keywords": [
         "software"
       ]
@@ -3810,126 +3783,6 @@
       ]
     },
     {
-      "id": "caleprocure:3540:0000041104",
-      "source_name": "California Cal eProcure",
-      "title": "0000041104 — RFQ-ITS 0895 Safe Software FME Flow Hosted Premium",
-      "description": "RFQ-ITS 0895 Safe Software FME Flow Hosted Premium | Type: RFx | Contact: Colette Walden colette.walden@fire.ca.gov",
-      "agency": "State of California (BU 3540, fire.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/3540/0000041104",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-21",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "caleprocure:3940:26-280-041",
-      "source_name": "California Cal eProcure",
-      "title": "26-280-041 — CommonLook Software",
-      "description": "CommonLook Software | Type: RFx | Contact: Stacey Elliott stacey.elliott@waterboards.ca.gov",
-      "agency": "State of California (BU 3940, waterboards.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/3940/26-280-041",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-28",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-11",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "caleprocure:0840:EDIS90926",
-      "source_name": "California Cal eProcure",
-      "title": "EDIS90926 RFQ-ITS Equipment and Software Maintenance - Quadient DS-180i Folder/Inserter",
-      "description": "EDIS90926 RFQ-ITS Equipment and Software Maintenance - Quadient DS-180i Folder/Inserter | Type: RFx | Contact: Gian Viggiano gviggiano@sco.ca.gov",
-      "agency": "State of California (BU 0840, sco.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/0840/EDIS90926",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-30",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "caleprocure:7502:0000041092",
-      "source_name": "California Cal eProcure",
-      "title": "0000041092 — IFB #26-0224447 VHSS Cornerstone LMS SaaS",
-      "description": "IFB #26-0224447 VHSS Cornerstone LMS SaaS | Type: RFx | Contact: Jamie Wong jamie.wong@state.ca.gov",
-      "agency": "State of California (BU 7502, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/7502/0000041092",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-08",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "saas"
-      ]
-    },
-    {
-      "id": "caleprocure:7502:0000041093",
-      "source_name": "California Cal eProcure",
-      "title": "0000041093 — IFB #26-0225605 VHSS Blackboard LMS SaaS",
-      "description": "IFB #26-0225605 VHSS Blackboard LMS SaaS | Type: RFx | Contact: Jamie Wong jamie.wong@state.ca.gov",
-      "agency": "State of California (BU 7502, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/7502/0000041093",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-08",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "saas"
-      ]
-    },
-    {
-      "id": "caleprocure:7730:0000040959",
-      "source_name": "California Cal eProcure",
-      "title": "0000040959 — RFQ FTB-2627-00888 Invariant Software Subscription and Support",
-      "description": "RFQ FTB-2627-00888 Invariant Software Subscription and Support | Type: RFx | Contact: Tommy Yu tommy.yu@ftb.ca.gov",
-      "agency": "State of California (BU 7730, ftb.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/7730/0000040959",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-29",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-24",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "planetbids:13982:149143",
       "source_name": "PlanetBids — Port of San Diego, CA",
       "title": "SECURITY SERVICES",
@@ -4965,24 +4818,23 @@
       ]
     },
     {
-      "id": "caleprocure:0511:0000041060",
-      "source_name": "California Cal eProcure",
-      "title": "0000041060 — Data Mastering for the Cradle-to-Career Data System",
-      "description": "Data Mastering for the Cradle-to-Career Data System | Type: RFx | Contact: Sebastien Chaubard sebastien.chaubard@c2c.ca.gov",
-      "agency": "State of California (BU 0511, c2c.ca.gov)",
+      "id": "hf3r-utnq:233019",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "INFORMATION TECHNOLOGY PROFESSIONAL SERVICES FOR THE LAPD",
+      "description": "Personal Services",
+      "agency": "Police",
       "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/0511/0000041060",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oOFVmIAO",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-04",
-      "it_score": 42,
+      "posted_date": "2026-12-18",
+      "due_date": "2027-02-25",
+      "it_score": 36,
       "is_new": false,
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-18",
       "matched_keywords": [
-        "system",
-        "data"
+        "information technology"
       ]
     },
     {
@@ -5483,6 +5335,26 @@
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "information technology"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233169",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "Graphic and Digital Designers RFQ (2026)",
+      "description": "Personal Services",
+      "agency": "Cultural Affairs",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000opGVnIAM",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-04",
+      "due_date": "2027-01-12",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "matched_keywords": [
+        "digital"
       ]
     },
     {
@@ -6003,6 +5875,26 @@
       "first_seen": "2026-09-23",
       "matched_keywords": [
         "ai"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:228906",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "GCS-10637-S - REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES - Closing: Continuous",
+      "description": "Personal Services",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000c2b0oIAA",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-04-01",
+      "due_date": "2028-04-01",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-09-23",
+      "matched_keywords": [
+        "records management"
       ]
     },
     {
@@ -6623,86 +6515,6 @@
       "first_seen": "2026-11-11",
       "matched_keywords": [
         "digital"
-      ]
-    },
-    {
-      "id": "caleprocure:3860:0000041079",
-      "source_name": "California Cal eProcure",
-      "title": "0000041079 — Digital Output & Finishing Services RFP # 10223433",
-      "description": "Digital Output & Finishing Services RFP # 10223433 | Type: RFx | Contact: Jennifer Etzler jennifer.etzler@water.ca.gov",
-      "agency": "State of California (BU 3860, water.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/3860/0000041079",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-05",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-03",
-      "matched_keywords": [
-        "digital"
-      ]
-    },
-    {
-      "id": "caleprocure:4265:0000037662",
-      "source_name": "California Cal eProcure",
-      "title": "0000037662 — CDPH SaPHIRE M&O - IT Services",
-      "description": "CDPH SaPHIRE M&O - IT Services | Type: RFx | Contact: Binh Thai binh.thai@state.ca.gov",
-      "agency": "State of California (BU 4265, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/4265/0000037662",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-06",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "it services"
-      ]
-    },
-    {
-      "id": "caleprocure:3940:0000037301",
-      "source_name": "California Cal eProcure",
-      "title": "0000037301 — Water Technical Access Portal (WaterTAP)",
-      "description": "Water Technical Access Portal (WaterTAP) | Type: RFx | Contact: Nichole Gutierrez nichole.gutierrez@state.ca.gov",
-      "agency": "State of California (BU 3940, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/3940/0000037301",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-15",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "portal"
-      ]
-    },
-    {
-      "id": "caleprocure:3940:0000040529",
-      "source_name": "California Cal eProcure",
-      "title": "0000040529 — Water Technical Access Portal (WaterTAP) 2.0",
-      "description": "Water Technical Access Portal (WaterTAP) 2.0 | Type: RFx | Contact: Nichole Gutierrez nichole.gutierrez@state.ca.gov",
-      "agency": "State of California (BU 3940, state.ca.gov)",
-      "state": "CA",
-      "url": "https://caleprocure.ca.gov/event/3940/0000040529",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-11-22",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "portal"
       ]
     }
   ]
