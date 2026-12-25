@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T18:07:04.062073+00:00",
+  "generated_at": "2026-12-25T04:47:02.478175+00:00",
   "counts": {
-    "total": 308,
-    "new": 10
+    "total": 305,
+    "new": 0
   },
   "health": {
-    "ok": 50,
+    "ok": 51,
     "total": 56,
     "sources": [
       {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 163,
+        "count": 157,
         "error": ""
       },
       {
@@ -46,9 +46,9 @@
       },
       {
         "source": "Baton Rouge LA — Bid Openings",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.brla.gov', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 500,
+        "error": ""
       },
       {
         "source": "Texas — Spot Bid Fair FY2026",
@@ -102,30 +102,30 @@
         "source": "SAM.gov (Federal)",
         "ok": false,
         "count": 0,
-        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F21%2F2026&postedTo=12%2F24%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
+        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F22%2F2026&postedTo=12%2F25%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
       },
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 76,
+        "count": 77,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 483,
+        "count": 485,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 41,
+        "count": 40,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 215,
+        "count": 217,
         "error": ""
       },
       {
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 481,
+        "count": 480,
         "error": ""
       },
       {
@@ -149,19 +149,19 @@
       {
         "source": "Ionwave",
         "ok": true,
-        "count": 51,
-        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; Tarrant County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Arlington, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://arlington-tx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; City of St. Joseph, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://stjosephmo.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Des Moines, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://dsm.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Dubuque, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofdubuque.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Edmond, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://edmondok.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; Washington County, MD: HTTPError: 429 Client Error: Too Many Requests for url: https://washco-md.ionwave.net/SourcingEvents.aspx?SourceType=1"
+        "count": 57,
+        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1"
       },
       {
         "source": "BuySpeed",
         "ok": true,
-        "count": 1237,
+        "count": 1236,
         "error": ""
       },
       {
         "source": "Ivalua",
         "ok": true,
-        "count": 61,
+        "count": 62,
         "error": ""
       },
       {
@@ -227,14 +227,14 @@
       {
         "source": "Los Angeles County, CA",
         "ok": true,
-        "count": 217,
+        "count": 218,
         "error": ""
       },
       {
         "source": "Tennessee Central Procurement Office",
         "ok": false,
         "count": 0,
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/invitations-to-bid--itb-.html"
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Atlanta Regional Commission, GA",
@@ -287,8 +287,8 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 107,
-        "error": "Northampton County, PA: ConnectTimeout: HTTPSConnectionPool(host='www.norcopa.gov', port=443): Max retries exceeded with url: /current-rfps (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.norcopa.gov', port=443) at 0x7fc225b01a00>, 'Connection to www.norcopa.gov timed out. (connect timeout=30)')); Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "count": 119,
+        "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "source": "North Carolina eVP",
@@ -317,7 +317,7 @@
       {
         "source": "California Cal eProcure",
         "ok": true,
-        "count": 326,
+        "count": 327,
         "error": ""
       },
       {
@@ -1642,7 +1642,7 @@
       "psc": "",
       "set_aside": "",
       "posted_date": "",
-      "due_date": "2026-12-30",
+      "due_date": "2027-01-08",
       "it_score": 63,
       "is_new": false,
       "first_seen": "2026-12-16",
@@ -1710,7 +1710,7 @@
       "posted_date": "2026-12-24",
       "due_date": "",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "cloud",
@@ -2504,7 +2504,7 @@
       "posted_date": "2026-12-24",
       "due_date": "",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "software"
@@ -2524,7 +2524,7 @@
       "posted_date": "2026-12-24",
       "due_date": "2027-01-14",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "software"
@@ -2544,7 +2544,7 @@
       "posted_date": "2026-12-24",
       "due_date": "2027-01-25",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "software"
@@ -2868,6 +2868,26 @@
       "first_seen": "2026-12-12",
       "matched_keywords": [
         "software"
+      ]
+    },
+    {
+      "id": "ionwave:tarrantcountytx:F2027070",
+      "source_name": "Ionwave — Tarrant County, TX",
+      "title": "Annual Contract for Adobe On-Demand, Managed Services, and Cloud Services",
+      "description": "Annual Contract for Adobe On-Demand, Managed Services, and Cloud Services",
+      "agency": "Tarrant County, TX",
+      "state": "TX",
+      "url": "https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1",
+      "naics": "",
+      "psc": "",
+      "set_aside": "F2027070",
+      "posted_date": "2026-12-09",
+      "due_date": "2027-01-07",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-13",
+      "matched_keywords": [
+        "cloud"
       ]
     },
     {
@@ -3691,21 +3711,21 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200391",
+      "id": "lacounty:RFB-IS-27200401",
       "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200391 — NinjaOne Subscription - AMENDMENT# 1 (PAGE 19)",
-      "description": "NinjaOne Subscription - AMENDMENT# 1 (PAGE 19) | Commodity: SOFTWARE-MICROCOMPUTER-INTEGRATED | Type: Commodity / Service",
+      "title": "RFB-IS-27200401 — MOBILE COMMUNICATION CAPTURE & M365 EDISCOVERY (REBID)",
+      "description": "MOBILE COMMUNICATION CAPTURE & M365 EDISCOVERY (REBID) | Commodity: SOFTWARE-MICROCOMPUTER-ACCOUNTING/ FINANCIAL-BOOKEEPING-BILL | Type: Commodity / Service",
       "agency": "Los Angeles County — Internal Services",
       "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200391",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200401",
       "naics": "",
       "psc": "",
       "set_aside": "",
       "posted_date": "",
-      "due_date": "2026-12-24",
+      "due_date": "2026-12-28",
       "it_score": 51,
       "is_new": false,
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-12",
       "matched_keywords": [
         "software"
       ]
@@ -3726,26 +3746,6 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-19",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "lacounty:RFB-IS-27200401",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200401 — MOBILE COMMUNICATION CAPTURE & M365 EDISCOVERY (REBID)",
-      "description": "MOBILE COMMUNICATION CAPTURE & M365 EDISCOVERY (REBID) | Commodity: SOFTWARE-MICROCOMPUTER-ACCOUNTING/ FINANCIAL-BOOKEEPING-BILL | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200401",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-28",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-12",
       "matched_keywords": [
         "software"
       ]
@@ -3851,26 +3851,6 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200417",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200417 — MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY)",
-      "description": "MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200417",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-05",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-19",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "lacounty:RFB-IS-27200428",
       "source_name": "Los Angeles County, CA",
       "title": "RFB-IS-27200428 — MAGNET AXIOM RENEWAL (BRAND ONLY)",
@@ -3886,6 +3866,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-23",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "lacounty:RFB-IS-27200417",
+      "source_name": "Los Angeles County, CA",
+      "title": "RFB-IS-27200417 — MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY)",
+      "description": "MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
+      "agency": "Los Angeles County — Internal Services",
+      "state": "CA",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200417",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2027-01-05",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-19",
       "matched_keywords": [
         "software"
       ]
@@ -4260,7 +4260,7 @@
       "posted_date": "2026-12-24",
       "due_date": "2027-01-28",
       "it_score": 48,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "system",
@@ -5062,7 +5062,7 @@
       "posted_date": "2026-12-24",
       "due_date": "",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "license"
@@ -5082,7 +5082,7 @@
       "posted_date": "2026-12-24",
       "due_date": "2027-01-21",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "data"
@@ -5102,7 +5102,7 @@
       "posted_date": "2026-12-24",
       "due_date": "",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "information technology"
@@ -5122,7 +5122,7 @@
       "posted_date": "2026-12-24",
       "due_date": "",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "information technology"
@@ -6369,26 +6369,6 @@
       ]
     },
     {
-      "id": "ionwave:nevada:919-HE Addendum 1",
-      "source_name": "Ionwave — State of Nevada, NV",
-      "title": "RFQ for Nevada State University Infrastructure Inventory and Atlas: Utility Mapping, Capacity Analysis, Surveying, and CAD/GIS Services",
-      "description": "RFQ for Nevada State University Infrastructure Inventory and Atlas: Utility Mapping, Capacity Analysis, Surveying, and CAD/GIS Services",
-      "agency": "State of Nevada, NV",
-      "state": "NV",
-      "url": "https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1",
-      "naics": "",
-      "psc": "",
-      "set_aside": "919-HE Addendum 1",
-      "posted_date": "2026-11-09",
-      "due_date": "2027-01-12",
-      "it_score": 36,
-      "is_new": true,
-      "first_seen": "2026-12-24",
-      "matched_keywords": [
-        "gis"
-      ]
-    },
-    {
       "id": "ncevp:15a8450c-4fdc-f111-84ea-001dd80db495",
       "source_name": "North Carolina eVP",
       "title": "Doc2440747988 — IT Sourcing Event DEQ AI Permitting Pilot",
@@ -6689,26 +6669,6 @@
       ]
     },
     {
-      "id": "arcgis:Doc859333",
-      "source_name": "Washington DC — Solicitations (PASS)",
-      "title": "FY27 OCTO Digital Document Accessibility Remediation Services",
-      "description": "FY27 OCTO Digital Document Accessibility Remediation Services",
-      "agency": "Office of the Chief Technology Officer",
-      "state": "DC",
-      "url": "https://ocp.dc.gov/service/solicitations",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-24",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "digital"
-      ]
-    },
-    {
       "id": "bonfire:pennbid:267596",
       "source_name": "Bonfire — PennBid (Pennsylvania local governments)",
       "title": "RFP 2027-04 DNN Website Maintenance & Support",
@@ -6826,26 +6786,6 @@
       "first_seen": "2026-12-10",
       "matched_keywords": [
         "artificial intelligence"
-      ]
-    },
-    {
-      "id": "buyspeed:nevadaepro.com:99SWC-S4091",
-      "source_name": "BuySpeed — Nevada ePro (State of Nevada)",
-      "title": "Data Colocation Center RFI",
-      "description": "Data Colocation Center RFI",
-      "agency": "Statewide Contracts",
-      "state": "NV",
-      "url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=99SWC-S4091&external=true&parentUrl=close",
-      "naics": "",
-      "psc": "",
-      "set_aside": "99SWC-S4091",
-      "posted_date": "",
-      "due_date": "2026-12-24",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-21",
-      "matched_keywords": [
-        "data"
       ]
     },
     {
