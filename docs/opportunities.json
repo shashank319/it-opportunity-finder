@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T04:47:02.478175+00:00",
+  "generated_at": "2026-12-25T18:03:52.795475+00:00",
   "counts": {
-    "total": 305,
+    "total": 304,
     "new": 0
   },
   "health": {
-    "ok": 51,
+    "ok": 50,
     "total": 56,
     "sources": [
       {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 157,
+        "count": 158,
         "error": ""
       },
       {
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 480,
+        "count": 483,
         "error": ""
       },
       {
@@ -155,7 +155,7 @@
       {
         "source": "BuySpeed",
         "ok": true,
-        "count": 1236,
+        "count": 1231,
         "error": ""
       },
       {
@@ -173,13 +173,13 @@
       {
         "source": "Infor Supplier Portal",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": ""
       },
       {
         "source": "JAGGAER",
         "ok": true,
-        "count": 51,
+        "count": 52,
         "error": ""
       },
       {
@@ -202,9 +202,9 @@
       },
       {
         "source": "QuestCDN",
-        "ok": true,
-        "count": 7,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "RTVision Connex",
@@ -227,14 +227,14 @@
       {
         "source": "Los Angeles County, CA",
         "ok": true,
-        "count": 218,
+        "count": 216,
         "error": ""
       },
       {
         "source": "Tennessee Central Procurement Office",
         "ok": false,
         "count": 0,
-        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/invitations-to-bid--itb-.html"
       },
       {
         "source": "Atlanta Regional Commission, GA",
@@ -251,7 +251,7 @@
       {
         "source": "NY Power Authority",
         "ok": true,
-        "count": 25,
+        "count": 26,
         "error": ""
       },
       {
@@ -263,13 +263,13 @@
       {
         "source": "NYS Contract Reporter",
         "ok": true,
-        "count": 845,
+        "count": 834,
         "error": ""
       },
       {
         "source": "Washington WEBS",
         "ok": true,
-        "count": 99,
+        "count": 97,
         "error": ""
       },
       {
@@ -323,7 +323,7 @@
       {
         "source": "State of Iowa — Bid Opportunities",
         "ok": true,
-        "count": 34,
+        "count": 35,
         "error": ""
       },
       {
@@ -335,7 +335,7 @@
       {
         "source": "Illinois Higher Ed Procurement Bulletin",
         "ok": true,
-        "count": 14,
+        "count": 0,
         "error": ""
       },
       {
@@ -349,7 +349,7 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 29,
+      "opportunity_count": 28,
       "agency_count": 27,
       "state_count": 10,
       "states": [
@@ -403,15 +403,6 @@
           "source_name": "OpenGov — City of St. Petersburg, FL"
         },
         {
-          "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-          "agency": "Fire Department",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "",
-          "it_score": 57,
-          "source_name": "New York City — City Record (Procurement)"
-        },
-        {
           "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
           "agency": "Office of the Chief Technology Officer",
           "state": "DC",
@@ -455,6 +446,15 @@
           "due_date": "2027-01-06",
           "it_score": 51,
           "source_name": "JAGGAER — Multnomah County, OR"
+        },
+        {
+          "title": "Request for Bids for Varonis Software Licensing",
+          "agency": "NYC Health + Hospitals",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "",
+          "it_score": 51,
+          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -2159,27 +2159,6 @@
       ]
     },
     {
-      "id": "dg92-zbpx:05727W0022001",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-      "description": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-      "agency": "Fire Department",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-10-28",
-      "due_date": "",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-10-28",
-      "matched_keywords": [
-        "software",
-        "license"
-      ]
-    },
-    {
       "id": "opengov:escambiacountyfl:310117",
       "source_name": "OpenGov — Escambia County, FL",
       "title": "Community Corrections Case Management Software System",
@@ -3751,26 +3730,6 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200422",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200422 — 15759P-DSB/SDN- LIVENX RENEWAL",
-      "description": "15759P-DSB/SDN- LIVENX RENEWAL | Commodity: SOFTWARE-MICROCOMPUTER-INTEGRATED | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200422",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-29",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-19",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "lacounty:RFB-IS-27200397",
       "source_name": "Los Angeles County, CA",
       "title": "RFB-IS-27200397 — CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19)",
@@ -3786,6 +3745,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-11",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "lacounty:RFB-IS-27200422",
+      "source_name": "Los Angeles County, CA",
+      "title": "RFB-IS-27200422 — 15759P-DSB/SDN- LIVENX RENEWAL",
+      "description": "15759P-DSB/SDN- LIVENX RENEWAL | Commodity: SOFTWARE-MICROCOMPUTER-INTEGRATED | Type: Commodity / Service",
+      "agency": "Los Angeles County — Internal Services",
+      "state": "CA",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200422",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-19",
       "matched_keywords": [
         "software"
       ]
@@ -3851,26 +3830,6 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200428",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200428 — MAGNET AXIOM RENEWAL (BRAND ONLY)",
-      "description": "MAGNET AXIOM RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200428",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2027-01-05",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-23",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "lacounty:RFB-IS-27200417",
       "source_name": "Los Angeles County, CA",
       "title": "RFB-IS-27200417 — MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY)",
@@ -3886,6 +3845,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-19",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "lacounty:RFB-IS-27200428",
+      "source_name": "Los Angeles County, CA",
+      "title": "RFB-IS-27200428 — MAGNET AXIOM RENEWAL (BRAND ONLY)",
+      "description": "MAGNET AXIOM RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
+      "agency": "Los Angeles County — Internal Services",
+      "state": "CA",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200428",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2027-01-05",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-23",
       "matched_keywords": [
         "software"
       ]
@@ -5569,26 +5548,6 @@
       ]
     },
     {
-      "id": "nyscr:2141683",
-      "source_name": "NYS Contract Reporter",
-      "title": "Opswat Kiosk and Drive Renewal",
-      "description": "Opswat Kiosk and Drive Renewal — Division: St. Lawrence/FDR Power Project — Category: Information Technology — Ad type: MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
-      "agency": "Power Authority of New York — St. Lawrence/FDR Power Project",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141683",
-      "naics": "",
-      "psc": "",
-      "set_aside": "MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
-      "posted_date": "2026-12-15",
-      "due_date": "2027-01-08",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "information technology"
-      ]
-    },
-    {
       "id": "nyscr:2141742",
       "source_name": "NYS Contract Reporter",
       "title": "iSOC Revisualization",
@@ -5621,6 +5580,26 @@
       "set_aside": "General",
       "posted_date": "2026-12-15",
       "due_date": "2027-01-07",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
+      "id": "nyscr:2141683",
+      "source_name": "NYS Contract Reporter",
+      "title": "Opswat Kiosk and Drive Renewal",
+      "description": "Opswat Kiosk and Drive Renewal — Division: St. Lawrence/FDR Power Project — Category: Information Technology — Ad type: MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
+      "agency": "Power Authority of New York — St. Lawrence/FDR Power Project",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141683",
+      "naics": "",
+      "psc": "",
+      "set_aside": "MWBE or SDVOB Discretionary procurement between $150,000 to $1,500,000",
+      "posted_date": "2026-12-15",
+      "due_date": "2027-01-08",
       "it_score": 36,
       "is_new": false,
       "first_seen": "2026-12-15",
@@ -5809,26 +5788,6 @@
       ]
     },
     {
-      "id": "nyscr:2141502",
-      "source_name": "NYS Contract Reporter",
-      "title": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY",
-      "description": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY — Division: Property Department — Location: East Niagara Street, City of Tonawanda, NY — Category: Real Property, Office, Hotel, Conferences & Meeting Space — Ad type: General",
-      "agency": "Niagara Frontier Transportation Authority — Property Department",
-      "state": "NY",
-      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141502",
-      "naics": "",
-      "psc": "",
-      "set_aside": "General",
-      "posted_date": "2026-12-08",
-      "due_date": "2026-12-30",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "license"
-      ]
-    },
-    {
       "id": "nyscr:2141414",
       "source_name": "NYS Contract Reporter",
       "title": "RFP 27902 Targeted Violence Risk Monitoring",
@@ -5846,6 +5805,26 @@
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "information technology"
+      ]
+    },
+    {
+      "id": "nyscr:2141502",
+      "source_name": "NYS Contract Reporter",
+      "title": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY",
+      "description": "License Opportunity for Parking Lot Use - East Niagara Street, City of Tonawanda, NY — Division: Property Department — Location: East Niagara Street, City of Tonawanda, NY — Category: Real Property, Office, Hotel, Conferences & Meeting Space — Ad type: General",
+      "agency": "Niagara Frontier Transportation Authority — Property Department",
+      "state": "NY",
+      "url": "https://www.nyscr.ny.gov/Ads/Search?Keyword=2141502",
+      "naics": "",
+      "psc": "",
+      "set_aside": "General",
+      "posted_date": "2026-12-08",
+      "due_date": "2026-12-30",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "license"
       ]
     },
     {
