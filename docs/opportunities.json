@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T18:03:52.795475+00:00",
+  "generated_at": "2026-12-26T04:43:46.777637+00:00",
   "counts": {
-    "total": 304,
+    "total": 305,
     "new": 0
   },
   "health": {
-    "ok": 50,
+    "ok": 49,
     "total": 56,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
-        "ok": true,
-        "count": 24,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='data.montgomerycountymd.gov', port=443): Read timed out. (read timeout=45)"
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
@@ -102,7 +102,7 @@
         "source": "SAM.gov (Federal)",
         "ok": false,
         "count": 0,
-        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F22%2F2026&postedTo=12%2F25%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
+        "error": "RuntimeError: 401 Client Error: Unauthorized for url: https://api.sam.gov/opportunities/v2/search?postedFrom=12%2F23%2F2026&postedTo=12%2F26%2F2026&limit=1000&offset=0&ptype=p%2Co%2Ck%2Cr&ncode=541511"
       },
       {
         "source": "PlanetBids",
@@ -179,7 +179,7 @@
       {
         "source": "JAGGAER",
         "ok": true,
-        "count": 52,
+        "count": 54,
         "error": ""
       },
       {
@@ -287,13 +287,13 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 119,
+        "count": 107,
         "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "source": "North Carolina eVP",
         "ok": true,
-        "count": 218,
+        "count": 219,
         "error": ""
       },
       {
@@ -323,7 +323,7 @@
       {
         "source": "State of Iowa — Bid Opportunities",
         "ok": true,
-        "count": 35,
+        "count": 37,
         "error": ""
       },
       {
@@ -349,7 +349,7 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 28,
+      "opportunity_count": 29,
       "agency_count": 27,
       "state_count": 10,
       "states": [
@@ -403,6 +403,15 @@
           "source_name": "OpenGov — City of St. Petersburg, FL"
         },
         {
+          "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
+          "agency": "Fire Department",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "",
+          "it_score": 57,
+          "source_name": "New York City — City Record (Procurement)"
+        },
+        {
           "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
           "agency": "Office of the Chief Technology Officer",
           "state": "DC",
@@ -446,15 +455,6 @@
           "due_date": "2027-01-06",
           "it_score": 51,
           "source_name": "JAGGAER — Multnomah County, OR"
-        },
-        {
-          "title": "Request for Bids for Varonis Software Licensing",
-          "agency": "NYC Health + Hospitals",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "",
-          "it_score": 51,
-          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -2159,6 +2159,27 @@
       ]
     },
     {
+      "id": "dg92-zbpx:05727W0022001",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
+      "description": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
+      "agency": "Fire Department",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-10-28",
+      "due_date": "",
+      "it_score": 57,
+      "is_new": false,
+      "first_seen": "2026-10-28",
+      "matched_keywords": [
+        "software",
+        "license"
+      ]
+    },
+    {
       "id": "opengov:escambiacountyfl:310117",
       "source_name": "OpenGov — Escambia County, FL",
       "title": "Community Corrections Case Management Software System",
@@ -3730,26 +3751,6 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200397",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200397 — CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19)",
-      "description": "CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19) | Commodity: SOFTWARE-MICROCOMPUTER-PROJECT MANAGEMENT | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200397",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-29",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-11",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "lacounty:RFB-IS-27200422",
       "source_name": "Los Angeles County, CA",
       "title": "RFB-IS-27200422 — 15759P-DSB/SDN- LIVENX RENEWAL",
@@ -3765,6 +3766,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-19",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "lacounty:RFB-IS-27200397",
+      "source_name": "Los Angeles County, CA",
+      "title": "RFB-IS-27200397 — CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19)",
+      "description": "CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19) | Commodity: SOFTWARE-MICROCOMPUTER-PROJECT MANAGEMENT | Type: Commodity / Service",
+      "agency": "Los Angeles County — Internal Services",
+      "state": "CA",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200397",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-11",
       "matched_keywords": [
         "software"
       ]
@@ -6048,26 +6069,6 @@
       ]
     },
     {
-      "id": "eeq6-nnwe:1200738",
-      "source_name": "Montgomery County MD — Solicitations",
-      "title": "Inmate phone, tablet, and digital mail services.",
-      "description": "Inmate phone, tablet, and digital mail services.",
-      "agency": "Department of Correction & Rehabilitation",
-      "state": "MD",
-      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
-      "naics": "",
-      "psc": "",
-      "set_aside": "N",
-      "posted_date": "2026-11-30",
-      "due_date": "2027-01-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "digital"
-      ]
-    },
-    {
       "id": "dg92-zbpx:M5-O",
       "source_name": "New York City — City Record (Procurement)",
       "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
@@ -6085,6 +6086,26 @@
       "first_seen": "2026-12-01",
       "matched_keywords": [
         "license"
+      ]
+    },
+    {
+      "id": "bidnetdirect:maryland/montgomerycounty:1200738",
+      "source_name": "BidNet Direct — Montgomery County, MD",
+      "title": "Inmate phone, tablet, and digital mail services.",
+      "description": "Inmate phone, tablet, and digital mail services.",
+      "agency": "Montgomery County, MD",
+      "state": "MD",
+      "url": "https://www.bidnetdirect.com/maryland/solicitations/open-bids/Inmate-phone-tablet-and-digital-mail-services/0000444818?purchasingGroupId=182876351&origin=2",
+      "naics": "",
+      "psc": "",
+      "set_aside": "1200738",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-04",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "digital"
       ]
     },
     {
