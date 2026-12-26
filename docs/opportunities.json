@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T04:43:46.777637+00:00",
+  "generated_at": "2026-12-26T17:06:15.906130+00:00",
   "counts": {
-    "total": 305,
+    "total": 304,
     "new": 0
   },
   "health": {
-    "ok": 49,
+    "ok": 50,
     "total": 56,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.montgomerycountymd.gov', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 24,
+        "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
@@ -149,8 +149,8 @@
       {
         "source": "Ionwave",
         "ok": true,
-        "count": 57,
-        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Fayetteville, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://fayetteville-ar.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Plano, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://planotx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; Lee's Summit R-7 School District, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://lsr7ebid.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; Blount County, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://blounttn.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Davenport, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://davenport.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Council Bluffs, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cbiabids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Nevada, NV: HTTPError: 429 Client Error: Too Many Requests for url: https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1"
+        "count": 51,
+        "error": "City of Elgin, IL: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofelgin.ionwave.net/SourcingEvents.aspx?SourceType=1; Iowa State University, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://iastate.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Arkansas, AR: HTTPError: 429 Client Error: Too Many Requests for url: https://arkansas.ionwave.net/SourcingEvents.aspx?SourceType=1; Tarrant County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Irving, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofirving.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Arlington, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://arlington-tx.ionwave.net/SourcingEvents.aspx?SourceType=1; El Paso County, TX: HTTPError: 429 Client Error: Too Many Requests for url: https://epcountypurchasing.ionwave.net/SourcingEvents.aspx?SourceType=1; City of St. Joseph, MO: HTTPError: 429 Client Error: Too Many Requests for url: https://stjosephmo.ionwave.net/SourcingEvents.aspx?SourceType=1; State of Tennessee, TN: HTTPError: 429 Client Error: Too Many Requests for url: https://tnstate.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Des Moines, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://dsm.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Iowa City, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://icgov.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Dubuque, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://cityofdubuque.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Ames, IA: HTTPError: 429 Client Error: Too Many Requests for url: https://amesbids.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Edmond, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://edmondok.ionwave.net/SourcingEvents.aspx?SourceType=1; City of Stillwater, OK: HTTPError: 429 Client Error: Too Many Requests for url: https://stillwater.ionwave.net/SourcingEvents.aspx?SourceType=1; Washington County, MD: HTTPError: 429 Client Error: Too Many Requests for url: https://washco-md.ionwave.net/SourcingEvents.aspx?SourceType=1"
       },
       {
         "source": "BuySpeed",
@@ -246,7 +246,7 @@
         "source": "Tyler Munis Self Service",
         "ok": true,
         "count": 2,
-        "error": "St. Louis County, MO: HTTPError: 503 Server Error: Service Unavailable for url: https://stlouiscountymovendors.munisselfservice.com/Vendors/VBids/Default.aspx; City of Fort Smith, AR: HTTPError: 404 Client Error: Not Found for url: https://cityoffortsmitharvendors.munisselfservice.com/Vendors/VBids/Default.aspx"
+        "error": "City of Fort Smith, AR: HTTPError: 404 Client Error: Not Found for url: https://cityoffortsmitharvendors.munisselfservice.com/Vendors/VBids/Default.aspx"
       },
       {
         "source": "NY Power Authority",
@@ -269,7 +269,7 @@
       {
         "source": "Washington WEBS",
         "ok": true,
-        "count": 97,
+        "count": 96,
         "error": ""
       },
       {
@@ -287,8 +287,8 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 107,
-        "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "count": 104,
+        "error": "Northampton County, PA: ConnectTimeout: HTTPSConnectionPool(host='www.norcopa.gov', port=443): Max retries exceeded with url: /current-rfps (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.norcopa.gov', port=443) at 0x7f0793e89d90>, 'Connection to www.norcopa.gov timed out. (connect timeout=30)')); Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "source": "North Carolina eVP",
@@ -349,7 +349,7 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 29,
+      "opportunity_count": 28,
       "agency_count": 27,
       "state_count": 10,
       "states": [
@@ -403,15 +403,6 @@
           "source_name": "OpenGov — City of St. Petersburg, FL"
         },
         {
-          "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-          "agency": "Fire Department",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "",
-          "it_score": 57,
-          "source_name": "New York City — City Record (Procurement)"
-        },
-        {
           "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
           "agency": "Office of the Chief Technology Officer",
           "state": "DC",
@@ -455,6 +446,15 @@
           "due_date": "2027-01-06",
           "it_score": 51,
           "source_name": "JAGGAER — Multnomah County, OR"
+        },
+        {
+          "title": "Request for Bids for Varonis Software Licensing",
+          "agency": "NYC Health + Hospitals",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "",
+          "it_score": 51,
+          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -2159,27 +2159,6 @@
       ]
     },
     {
-      "id": "dg92-zbpx:05727W0022001",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-      "description": "057270000423-License Plate Recognition Software (100 Rekor Scout)",
-      "agency": "Fire Department",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-10-28",
-      "due_date": "",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-10-28",
-      "matched_keywords": [
-        "software",
-        "license"
-      ]
-    },
-    {
       "id": "opengov:escambiacountyfl:310117",
       "source_name": "OpenGov — Escambia County, FL",
       "title": "Community Corrections Case Management Software System",
@@ -2868,26 +2847,6 @@
       "first_seen": "2026-12-12",
       "matched_keywords": [
         "software"
-      ]
-    },
-    {
-      "id": "ionwave:tarrantcountytx:F2027070",
-      "source_name": "Ionwave — Tarrant County, TX",
-      "title": "Annual Contract for Adobe On-Demand, Managed Services, and Cloud Services",
-      "description": "Annual Contract for Adobe On-Demand, Managed Services, and Cloud Services",
-      "agency": "Tarrant County, TX",
-      "state": "TX",
-      "url": "https://tarrantcountytx.ionwave.net/SourcingEvents.aspx?SourceType=1",
-      "naics": "",
-      "psc": "",
-      "set_aside": "F2027070",
-      "posted_date": "2026-12-09",
-      "due_date": "2027-01-07",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-13",
-      "matched_keywords": [
-        "cloud"
       ]
     },
     {
@@ -3751,26 +3710,6 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200422",
-      "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200422 — 15759P-DSB/SDN- LIVENX RENEWAL",
-      "description": "15759P-DSB/SDN- LIVENX RENEWAL | Commodity: SOFTWARE-MICROCOMPUTER-INTEGRATED | Type: Commodity / Service",
-      "agency": "Los Angeles County — Internal Services",
-      "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200422",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-29",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-19",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "lacounty:RFB-IS-27200397",
       "source_name": "Los Angeles County, CA",
       "title": "RFB-IS-27200397 — CYBERARK CONJUR ENTERPRISE - AMENDMENT# 1 (PAGE 19)",
@@ -3786,6 +3725,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-11",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "lacounty:RFB-IS-27200422",
+      "source_name": "Los Angeles County, CA",
+      "title": "RFB-IS-27200422 — 15759P-DSB/SDN- LIVENX RENEWAL",
+      "description": "15759P-DSB/SDN- LIVENX RENEWAL | Commodity: SOFTWARE-MICROCOMPUTER-INTEGRATED | Type: Commodity / Service",
+      "agency": "Los Angeles County — Internal Services",
+      "state": "CA",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200422",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-12-19",
       "matched_keywords": [
         "software"
       ]
@@ -6069,6 +6028,26 @@
       ]
     },
     {
+      "id": "eeq6-nnwe:1200738",
+      "source_name": "Montgomery County MD — Solicitations",
+      "title": "Inmate phone, tablet, and digital mail services.",
+      "description": "Inmate phone, tablet, and digital mail services.",
+      "agency": "Department of Correction & Rehabilitation",
+      "state": "MD",
+      "url": "https://www.montgomerycountymd.gov/office-procurement/solicitations-contracts",
+      "naics": "",
+      "psc": "",
+      "set_aside": "N",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-01-04",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "digital"
+      ]
+    },
+    {
       "id": "dg92-zbpx:M5-O",
       "source_name": "New York City — City Record (Procurement)",
       "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
@@ -6086,26 +6065,6 @@
       "first_seen": "2026-12-01",
       "matched_keywords": [
         "license"
-      ]
-    },
-    {
-      "id": "bidnetdirect:maryland/montgomerycounty:1200738",
-      "source_name": "BidNet Direct — Montgomery County, MD",
-      "title": "Inmate phone, tablet, and digital mail services.",
-      "description": "Inmate phone, tablet, and digital mail services.",
-      "agency": "Montgomery County, MD",
-      "state": "MD",
-      "url": "https://www.bidnetdirect.com/maryland/solicitations/open-bids/Inmate-phone-tablet-and-digital-mail-services/0000444818?purchasingGroupId=182876351&origin=2",
-      "naics": "",
-      "psc": "",
-      "set_aside": "1200738",
-      "posted_date": "2026-11-30",
-      "due_date": "2027-01-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "digital"
       ]
     },
     {
@@ -6366,6 +6325,26 @@
       "first_seen": "2026-11-10",
       "matched_keywords": [
         "information technology"
+      ]
+    },
+    {
+      "id": "ionwave:nevada:919-HE Addendum 1",
+      "source_name": "Ionwave — State of Nevada, NV",
+      "title": "RFQ for Nevada State University Infrastructure Inventory and Atlas: Utility Mapping, Capacity Analysis, Surveying, and CAD/GIS Services",
+      "description": "RFQ for Nevada State University Infrastructure Inventory and Atlas: Utility Mapping, Capacity Analysis, Surveying, and CAD/GIS Services",
+      "agency": "State of Nevada, NV",
+      "state": "NV",
+      "url": "https://nevada.ionwave.net/SourcingEvents.aspx?SourceType=1",
+      "naics": "",
+      "psc": "",
+      "set_aside": "919-HE Addendum 1",
+      "posted_date": "2026-11-09",
+      "due_date": "2027-01-12",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-12-24",
+      "matched_keywords": [
+        "gis"
       ]
     },
     {
