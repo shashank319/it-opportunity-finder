@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T04:29:29.353679+00:00",
+  "generated_at": "2026-12-27T17:38:41.847264+00:00",
   "counts": {
-    "total": 305,
+    "total": 295,
     "new": 0
   },
   "health": {
@@ -46,9 +46,9 @@
       },
       {
         "source": "Baton Rouge LA — Bid Openings",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.brla.gov', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 500,
+        "error": ""
       },
       {
         "source": "Texas — Spot Bid Fair FY2026",
@@ -70,9 +70,9 @@
       },
       {
         "source": "New York City — Current RFP (MOCS)",
-        "ok": false,
-        "count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='data.cityofnewyork.us', port=443): Read timed out. (read timeout=45)"
+        "ok": true,
+        "count": 111,
+        "error": ""
       },
       {
         "source": "New York State — SUCF Advertised Procurements",
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 483,
+        "count": 484,
         "error": ""
       },
       {
@@ -191,7 +191,7 @@
       {
         "source": "BeaconBid",
         "ok": true,
-        "count": 14,
+        "count": 15,
         "error": ""
       },
       {
@@ -215,8 +215,8 @@
       {
         "source": "CivicPlus Bids",
         "ok": true,
-        "count": 314,
-        "error": "City of Buffalo, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.buffalony.gov/bids.aspx; City of Yonkers, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.yonkersny.gov/Bids.aspx?CatID=showStatus&txtSort=Title&showAllBids=&Status=open; Scott County, MN: HTTPError: 403 Client Error: Forbidden for url: https://www.scottcountymn.gov/bids.aspx"
+        "count": 307,
+        "error": "City of Buffalo, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.buffalony.gov/bids.aspx; City of Yonkers, NY: HTTPError: 403 Client Error: Forbidden for url: https://www.yonkersny.gov/Bids.aspx?CatID=showStatus&txtSort=Title&showAllBids=&Status=open; Scott County, MN: HTTPError: 403 Client Error: Forbidden for url: https://www.scottcountymn.gov/bids.aspx; City of Trenton, NJ: HTTPError: 403 Client Error: Forbidden for url: https://www.trentonnj.org/Bids.aspx"
       },
       {
         "source": "Schenectady County, NY",
@@ -234,7 +234,7 @@
         "source": "Tennessee Central Procurement Office",
         "ok": false,
         "count": 0,
-        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/invitations-to-bid--itb-.html"
+        "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
       },
       {
         "source": "Atlanta Regional Commission, GA",
@@ -257,7 +257,7 @@
       {
         "source": "DemandStar",
         "ok": true,
-        "count": 40,
+        "count": 41,
         "error": ""
       },
       {
@@ -274,9 +274,9 @@
       },
       {
         "source": "Bid Locker",
-        "ok": true,
-        "count": 50,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError: 403 Client Error: Forbidden for url: https://bidlocker.us/r/_"
       },
       {
         "source": "PeopleSoft Bids",
@@ -287,8 +287,8 @@
       {
         "source": "Custom bid pages",
         "ok": true,
-        "count": 119,
-        "error": "Sumner County, TN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "count": 116,
+        "error": ""
       },
       {
         "source": "North Carolina eVP",
@@ -304,9 +304,9 @@
       },
       {
         "source": "Pennsylvania eMarketplace",
-        "ok": true,
-        "count": 186,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='www.emarketplace.state.pa.us', port=443): Max retries exceeded with url: /Search.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emarketplace.state.pa.us', port=443) at 0x7f95abde1be0>, 'Connection to www.emarketplace.state.pa.us timed out. (connect timeout=120)'))"
       },
       {
         "source": "Florida Vendor Bid System",
@@ -349,8 +349,8 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 28,
-      "agency_count": 27,
+      "opportunity_count": 26,
+      "agency_count": 25,
       "state_count": 10,
       "states": [
         "CA",
@@ -364,17 +364,8 @@
         "PA",
         "TX"
       ],
-      "demand_score": 91,
+      "demand_score": 85,
       "examples": [
-        {
-          "title": "ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE (ESRI) ARCGIS ENTERPRISE SOFTWARE LICENSE",
-          "agency": "City of Trenton, NJ",
-          "state": "NJ",
-          "url": "https://www.trentonnj.org/bids.aspx?bidID=1240",
-          "due_date": "2026-12-31",
-          "it_score": 63,
-          "source_name": "CivicPlus Bids — City of Trenton, NJ"
-        },
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
           "agency": "Los Angeles County",
@@ -455,6 +446,15 @@
           "due_date": "",
           "it_score": 51,
           "source_name": "New York City — City Record (Procurement)"
+        },
+        {
+          "title": "Wetland Identification, Mitigation and Related Permitting Activities",
+          "agency": "City of Jacksonville",
+          "state": "FL",
+          "url": "https://eims.fa.us2.oraclecloud.com/fscmUI/faces/NegotiationAbstracts?prcBuId=300000008806179",
+          "due_date": "2027-01-07",
+          "it_score": 51,
+          "source_name": "Oracle Fusion — City of Jacksonville"
         }
       ]
     },
@@ -1302,27 +1302,6 @@
       ]
     },
     {
-      "id": "paemkt:DOC2483717743",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "DOC2483717743 — Self-Service Professional Photo Booth Image Manage",
-      "description": "Self Service Professional Photo Booth And Image Management Solution This Request For Proposals Rfp Provides Interested Offerors With Sufficient Information To Prepare And Submit Proposals For Consideration By Pennsylvania S State System Of Higher Education Hereinafter State System To Provide Self Service Photo Booth And Image Management Solution Including Equipment Software And Related Services On Behalf Of Its Universities This Rfp Is Intended To Result In The Award Of A Single Contract An Award Under This Rfp Does Not Guarantee Any Work Or Minimum Volume Of Services Nor Does It Commit The State System To Require Or Procure Services From The Awardee The State System Makes No Guarantee As To The Number Or Size Of Engagements That May Be Procured Under An Awarded Contract The State System Seeks A Scalable Self Service Solution That Reduces Reliance On Scheduled Photographer Sessions Expands Equitable Access To Professional Quality Photography And Integrates Into Existing Career Services And Hr Onboarding Workflows Offerors Must Be Able To Provide Both Self Service Professional Photo Booth Equipment And Self Service Professional Photo Booth Software To Be Considered The Rfp Can Be Found At Https Portal Us Bn Cloud Ariba Com Dashboard Public Appext Comsapsbncdiscoveryui Leads Search Anid An01525385575 If Interested In Responding To This Procurement Opportunity Click The Respond Button Above To Access The Solicitation Documents And To Log Into Your Account With Your Existing Ariba Network Username And Password If Needed Use The Forgot Username And Forgot Password Links If You Do Not Have An Account Click The Register Now Button And Follow The Instructions Suppliers Must Be Registered At The Ariba Network To Access The Solicitation Instructions For Viewing The Solicitation Are Available Here Passhe Bid Response Guide Ariba Com Https Support Ariba Com Item View 198781 Additional Supplier... | Type: RFP | County: Multiple",
-      "agency": "PA State Sys of Higher Ed",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=DOC2483717743",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-19",
-      "due_date": "2027-01-07",
-      "it_score": 72,
-      "is_new": false,
-      "first_seen": "2026-11-19",
-      "matched_keywords": [
-        "software",
-        "cloud"
-      ]
-    },
-    {
       "id": "jaggaer:FSU:ITN 6860-6",
       "source_name": "JAGGAER — Florida State University",
       "title": "Camp Registration Software",
@@ -1429,29 +1408,6 @@
         "application",
         "system",
         "api"
-      ]
-    },
-    {
-      "id": "paemkt:4400034815",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "4400034815 — Agile Digital Development ITQ",
-      "description": "The Purpose Of The Digital Development Services Itq Is To Qualify Responsible And Responsive Contractors To Perform Digital Service Work For The Commonwealth Of Pennsylvania S Executive Agencies To Ensure That Digital Experiences For Pennsylvanians Are Simple Seamless And Secure This Contract Is For Fixed Price Deliverables Based Digital Development It Services Projects The Commonwealth When It Determines That It Is In Its Best Interest Reserves The Right To Create Separate Itqs For Specific Projects If Separate Itqs Are Established For Specific Projects All Vendors Will Have To Separately Qualify For Those Itqs If They Are Interested In Quoting And Participating In Those Specific Projects The Purchase Of Hardware Software And Staff Augmentation Services Are Not Permitted Under This Contract Agile Digital Development Master Contract 4400032059 Was Replaced With Agile Digital Development Master Contract 4400034815 On 6 24 2026 Please A Href Https Www Dgs Pa Gov Materials Services Procurement Procurement Resources Pages Itq Documents Aspx Target Blank Click Here A To View A List Of Itq Contracts And Related Documents First Suppliers Must Register As A Procurement Vendor With The Commonwealth Of Pennsylvania And Receive A Six Digit Vendor Number Suppliers Will Register In The Pa Supplier Portal At A Href Https Pasupplierportal State Pa Us Irj Portal Anonymous Target Blank Click Here A Lastly Suppliers Are Required To Create A User Profile Within Our Pa Jaggaer Portal To Complete Qualification Requirements Please A Href Https Solutions Sciquest Com Apps Router Supplierlogin Custorg Commonwealthpa Target Blank Click Here A To Go To The Pa Jaggaer Portal Qualifications Will Only Be Accepted Electronically Through Jaggaer Technical Support Is Available Via Jaggaer At A Href Https Www Jaggaer Com Service Support Supplier Support Target Blank Jaggaer Support A Or 800 233 1... | Type: ITQ | County: Statewide",
-      "agency": "Department of General Services",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400034815",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-07-29",
-      "due_date": "2030-06-02",
-      "it_score": 69,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "software",
-        "development",
-        "digital",
-        "it services"
       ]
     },
     {
@@ -1628,28 +1584,6 @@
         "software",
         "application",
         "analytics"
-      ]
-    },
-    {
-      "id": "civicplus:https://www.trentonnj.org/bids.aspx?bidID=1240",
-      "source_name": "CivicPlus Bids — City of Trenton, NJ",
-      "title": "ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE (ESRI) ARCGIS ENTERPRISE SOFTWARE LICENSE",
-      "description": "ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE (ESRI) ARCGIS ENTERPRISE SOFTWARE LICENSE",
-      "agency": "City of Trenton, NJ",
-      "state": "NJ",
-      "url": "https://www.trentonnj.org/bids.aspx?bidID=1240",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-31",
-      "it_score": 63,
-      "is_new": false,
-      "first_seen": "2026-12-05",
-      "matched_keywords": [
-        "software",
-        "systems",
-        "license"
       ]
     },
     {
@@ -1989,27 +1923,6 @@
       "matched_keywords": [
         "software",
         "license"
-      ]
-    },
-    {
-      "id": "paemkt:Doc2322165885",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "Doc2322165885 — Clinical Placement and Education Management System",
-      "description": "Pennsylvania S State System Of Higher Education State System Is Seeking Suppliers To Respond To A Request For Proposals Rfp To Provide A Clinical Placement And Education Management System To The State System Universities To Download Copies Of The Bid Package As Referenced In This Advertisement Prospective Suppliers Must Be Registered On Sap Business Network S Website Https Service Ariba Com Authenticator Aw Ad Ssoidp The Rfp Package Will Be Available On The Sap Business Network Passhe Webpage Https Portal Us Bn Cloud Ariba Com Dashboard Public Appext Comsapsbncdiscoveryui Leads Search Anid An01525385575 For Review At 2 00 Pm Est Wednesday December 2 2026 The State System Encourages Responses And Or Participation By Small Disadvantaged Minority Women Owned And Veteran Owned Firms | Type: RFP | County: Statewide",
-      "agency": "PA State Sys of Higher Ed",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=Doc2322165885",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-02",
-      "due_date": "2027-01-15",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-02",
-      "matched_keywords": [
-        "system",
-        "cloud"
       ]
     },
     {
@@ -3252,66 +3165,6 @@
       ]
     },
     {
-      "id": "paemkt:Doc2186390380",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "Doc2186390380 — International Student Recruitment",
-      "description": "The Pennsylvania State System Of Higher Education Hereinafter The State System Is Seeking 3Rd Party Student Recruitment Agencies Hereinafter Contractor To Partner With And Recruit Prospective International Students To Undertake Academic Programs And Or The English Language Program At One Of The Ten 10 State System Universities Or Multiple Universities The Contractors Are Expected To Recruit Potential International Students Over The Term Of The Contract The Purpose Of This Invitation To Qualify Itq Is To Select A Pool Of Qualified Firms And Individuals That Can Provide International Student Recruitment Services For The State System This Itq Will Result In Multiple Participation Award Contracts Successful Placement On The Award List Provides Eligible Contractors With The Ability To Provide The Services On An As Needed Basis It Is Not A Guarantee That The State System Will Request The Contractor To Provide The Services The State System Makes No Guarantee As To The Number And Size Of Engagements Which May Be Procured Under An Awarded Contract Determination Regarding Which Of The Multiple Awarded Contracts Will Be Used Is Expected To Be Made On A University By University Basis Based On The Option That Best Suits Their Needs And Offers The Best Value The Rfp Can Be Found Directly At Https Portal Us Bn Cloud Ariba Com Dashboard Public Appext Comsapsbncdiscoveryui Rfxevent Preview 1110012293 Anid Anonymous If Interested In Responding To This Procurement Opportunity Click The Respond Button Above To Access The Solicitation Documents And To Log Into Your Account With Your Existing Ariba Network Username And Password If Needed Use The Forgot Username And Forgot Password Links If You Do Not Have An Account Click The Register Now Button And Follow The Instructions Suppliers Must Be Registered At The Ariba Network To Access The Solicitation Instructions For Viewing The Solicitation Are Available Here Passhe ... | Type: ITQ | County: Multiple",
-      "agency": "PA State Sys of Higher Ed",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=Doc2186390380",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-05-07",
-      "due_date": "2031-12-30",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "cloud"
-      ]
-    },
-    {
-      "id": "paemkt:4400031933",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "4400031933 — Per Diem Nursing ITQ",
-      "description": "The Purpose Of The Per Diem Nursing Itq Is To Qualify Responsible And Responsive Contractors To Perform Short Term No More Than 90 Days Per Diem Direct Care Registered Nurse Rn Licensed Practical Nurse Lpn And Certified Nursing Assistant Services Cna To The Commonwealth Of Pennsylvania S The Purchase Of Hardware Software Are Not Permitted Under This Contract Please A Href Https Www Dgs Pa Gov Materials Services Procurement Procurement Resources Pages Itq Documents Aspx Target Blank Click Here A To View A List Of Itq Contracts And Related Documents First Suppliers Must Register As A Procurement Vendor With The Commonwealth Of Pennsylvania And Receive A Six Digit Vendor Number Suppliers Will Register In The Pa Supplier Portal At A Href Https Pasupplierportal State Pa Us Irj Portal Anonymous Target Blank Click Here A Lastly Suppliers Are Required To Create A User Profile Within Our Pa Jaggaer Portal To Complete Qualification Requirements Please A Href Https Solutions Sciquest Com Apps Router Supplierlogin Custorg Commonwealthpa Target Blank Click Here A To Go To The Pa Jaggaer Portal Qualifications Will Only Be Accepted Electronically Through Jaggaer Technical Support Is Available Via Jaggaer At A Href Https Www Jaggaer Com Service Support Supplier Support Target Blank Jaggaer Support A Or 800 233 1121 | Type: ITQ | County: Statewide",
-      "agency": "Department of General Services",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400031933",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-02-01",
-      "due_date": "2031-01-31",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "paemkt:4400032124",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "4400032124 — Language Services ITQ",
-      "description": "The Purpose Of The Language Services Itq Is To Qualify Responsible And Responsive Contractors To Perform Interpretation And Translation Services Materials To Commonwealth Of Pennsylvania S Executive Agencies In Addition Local Public Procurement Units As Defined By The Commonwealth Procurement Code May Use This Contract In Accordance With The Costars Provision Contained In This Document The Purchase Of Hardware Software And Staff Augmentation Services Are Not Permitted Under This Contract Please A Href Https Www Dgs Pa Gov Materials Services Procurement Procurement Resources Pages Itq Documents Aspx Target Blank Click Here A To View A List Of Itq Contracts And Related Documents First Suppliers Must Register As A Procurement Vendor With The Commonwealth Of Pennsylvania And Receive A Six Digit Vendor Number Suppliers Will Register In The Pa Supplier Portal At A Href Https Pasupplierportal State Pa Us Irj Portal Anonymous Target Blank Click Here A Lastly Suppliers Are Required To Create A User Profile Within Our Pa Jaggaer Portal To Complete Qualification Requirements Please A Href Https Solutions Sciquest Com Apps Router Supplierlogin Custorg Commonwealthpa Target Blank Click Here A To Go To The Pa Jaggaer Portal Qualifications Will Only Be Accepted Electronically Through Jaggaer Technical Support Is Available Via Jaggaer At A Href Https Www Jaggaer Com Service Support Supplier Support Target Blank Jaggaer Support A Or 800 233 1121 | Type: ITQ | County: Statewide",
-      "agency": "Department of General Services",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400032124",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-01-01",
-      "due_date": "2031-12-31",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "opengov:pasadena:223250",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Authorized BMW Motorcycle Maintenance, Service, Repair, and OEM Parts",
@@ -3367,26 +3220,6 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-09-23",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "paemkt:COSTARS 6",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "COSTARS 6 — Software",
-      "description": "This Contract For Software Is For Exclusive Use By Local Public Procurement Units And State Affiliated Entities Registered With The Department Of General Services As Costars Members Bids Will Be Accepted At The Address Below On Any Given Commonwealth Business Day Any Bid Received After The Bid Opening Time Will Be Opened On The Next Commonwealth Business Day | Type: COSTARS | County: Statewide",
-      "agency": "Department of General Services",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=COSTARS 6",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2010-08-03",
-      "due_date": "2099-12-31",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-11",
       "matched_keywords": [
         "software"
       ]
@@ -3832,13 +3665,13 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200417",
+      "id": "lacounty:RFB-IS-27200423",
       "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200417 — MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY)",
-      "description": "MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
+      "title": "RFB-IS-27200423 — 937060-DRAGOS LICENSES AND RETAINER RENEWAL - BRAND SPECIFIC",
+      "description": "937060-DRAGOS LICENSES AND RETAINER RENEWAL - BRAND SPECIFIC | Commodity: SOFTWARE-MICROCOMPUTER-PROJECT MANAGEMENT | Type: Commodity / Service",
       "agency": "Los Angeles County — Internal Services",
       "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200417",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200423",
       "naics": "",
       "psc": "",
       "set_aside": "",
@@ -3852,13 +3685,13 @@
       ]
     },
     {
-      "id": "lacounty:RFB-IS-27200423",
+      "id": "lacounty:RFB-IS-27200417",
       "source_name": "Los Angeles County, CA",
-      "title": "RFB-IS-27200423 — 937060-DRAGOS LICENSES AND RETAINER RENEWAL - BRAND SPECIFIC",
-      "description": "937060-DRAGOS LICENSES AND RETAINER RENEWAL - BRAND SPECIFIC | Commodity: SOFTWARE-MICROCOMPUTER-PROJECT MANAGEMENT | Type: Commodity / Service",
+      "title": "RFB-IS-27200417 — MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY)",
+      "description": "MAGNET SUBSCRIPTION RENEWAL (BRAND ONLY) | Commodity: MAINTENANCE/SUPPORT - SOFTWARE | Type: Commodity / Service",
       "agency": "Los Angeles County — Internal Services",
       "state": "CA",
-      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200423",
+      "url": "https://camisvr.co.la.ca.us/LACoBids/BidLookUp/OpenBidList?TextSearch=RFB-IS-27200417",
       "naics": "",
       "psc": "",
       "set_aside": "",
@@ -4752,27 +4585,6 @@
       "first_seen": "2026-11-11",
       "matched_keywords": [
         "system",
-        "information technology"
-      ]
-    },
-    {
-      "id": "paemkt:4400004480",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "4400004480 — Master IT Services ITQ Contract",
-      "description": "The Commonwealth Is Soliciting Suppliers To Submit Proposals In Response To The Master Information Technology It Services Invitation To Qualify Itq Contract 400004480 Please Review The Statement Of Work And The Terms And Conditions For Additional Information | Type: ITQ | County: Statewide",
-      "agency": "Department of General Services",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400004480",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2009-04-13",
-      "due_date": "2099-12-31",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-11-11",
-      "matched_keywords": [
-        "it services",
         "information technology"
       ]
     },
@@ -6167,26 +5979,6 @@
       "first_seen": "2026-12-18",
       "matched_keywords": [
         "data"
-      ]
-    },
-    {
-      "id": "paemkt:260382",
-      "source_name": "Pennsylvania eMarketplace",
-      "title": "260382 — EXPIRED RESTAURANT LIQUOR LICENSE EXCESS AUCTION",
-      "description": "The Pennsylvania Liquor Control Board Plcb Is Accepting Bids For The Rights To File Transfer Applications For Certain Expired Restaurant Liquor Licenses That Have Not Received Bids During A Previous Auction As Set Forth In This Invitation For Bids 260382 Ifb And In Conformity With Section 470 3 L Of The Pennsylvania Liquor Code 47 P S 4 470 3 L | Type: IFB | County: Multiple",
-      "agency": "Liquor Control Board",
-      "state": "PA",
-      "url": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=260382",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-23",
-      "due_date": "2027-01-25",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-23",
-      "matched_keywords": [
-        "license"
       ]
     },
     {
